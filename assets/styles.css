@@ -443,3 +443,22 @@ p { margin: 0 0 1em; }
   .brand img { width: 42px; height: 40px; }
   .brand-name { font-size: 1.05rem; }
 }
+
+/* ---------- Accueil : titre centré (option A) ---------- */
+.hero-centered { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: var(--space-3); }
+.hero-centered .hero-logo { order: -1; width: 160px; justify-self: center; }
+.hero-centered .hero-logo::before { inset: -18%; }
+.hero-centered .hero-logo img { border-radius: 22px; }
+.hero-centered .eyebrow { justify-content: center; }
+.hero-centered h1 { font-size: clamp(3rem, 9vw, 6.4rem); line-height: .98; margin-bottom: 18px; }
+.hero-centered h1 .sub { display: block; font-size: .42em; font-style: italic; font-weight: 600; color: var(--color-primary); margin-top: 14px; letter-spacing: 0; }
+.hero-centered .hero-lead { margin-inline: auto; max-width: 46ch; }
+.hero-centered .hero-actions, .hero-centered .hero-meta { justify-content: center; }
+.hero:has(.hero-centered)::before {
+  background:
+    radial-gradient(70% 60% at 50% 40%, rgba(239, 122, 26, .22), transparent 65%),
+    linear-gradient(180deg, rgba(17, 14, 12, .8), rgba(17, 14, 12, .9) 60%, var(--color-bg));
+}
+@media (max-width: 880px) {
+  .hero-centered .hero-logo { width: 140px; justify-self: center; }
+}
