@@ -132,6 +132,7 @@ p { margin: 0 0 1em; }
 }
 .fab-carte:hover { transform: translateY(-2px); box-shadow: 0 18px 40px -10px rgba(242, 194, 0, .75), 0 4px 12px rgba(0, 0, 0, .5); }
 .fab-carte .icon { width: 22px; height: 22px; }
+@media (min-width: 881px) { .fab-carte { display: none; } }
 .fab-carte.is-hidden { opacity: 0; pointer-events: none; transform: translateY(12px); }
 
 /* ---------- Hero ---------- */
