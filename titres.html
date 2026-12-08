@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Essais de titres · La Rôtisserie de Jannah</title>
+  <meta name="robots" content="noindex">
+  <link rel="preload" href="assets/fonts/playfair-display-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/karla-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/styles.css?v=5">
+  <style>
+    .variant-label {
+      position: relative; z-index: 20;
+      display: flex; align-items: center; gap: 12px;
+      padding: 14px 20px; background: var(--color-gold); color: #1a1204;
+      font-weight: 800; font-size: 1.05rem;
+    }
+    .variant-label span { font-weight: 600; font-size: .92rem; opacity: .8; }
+    .demo { min-height: 640px; }
+    .demo .hero-meta { display: none; }
+
+    /* ---------- A : centré, monumental ---------- */
+    .v-a .hero-grid { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: var(--space-3); }
+    .v-a .hero-logo { order: -1; width: 150px; justify-self: center; }
+    .v-a .hero-logo img { border-radius: 22px; }
+    .v-a .eyebrow { justify-content: center; }
+    .v-a h1 { font-size: clamp(3rem, 9vw, 6.4rem); line-height: .98; margin-bottom: 14px; }
+    .v-a h1 .sub { display: block; font-size: .42em; font-style: italic; font-weight: 600; color: var(--color-primary); margin-top: 14px; letter-spacing: 0; }
+    .v-a .hero-lead { margin-inline: auto; text-align: center; }
+    .v-a .hero-actions { justify-content: center; }
+    .v-a.hero::before { background: radial-gradient(70% 60% at 50% 40%, rgba(239,122,26,.22), transparent 65%), linear-gradient(180deg, rgba(17,14,12,.8), rgba(17,14,12,.9) 60%, var(--color-bg)); }
+
+    /* ---------- B : éditorial en escalier ---------- */
+    .v-b h1 { font-size: clamp(2.3rem, 5.6vw, 5.2rem); line-height: .95; letter-spacing: -.025em; margin-bottom: var(--space-3); }
+    .v-b h1 .l1 { display: block; white-space: nowrap; }
+    .v-b h1 .l2 { display: block; padding-left: .9em; font-style: italic; color: var(--color-primary); }
+    .v-b h1 .l3 { display: flex; align-items: center; gap: 18px; font-size: .36em; font-family: var(--font-body); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--color-cream); margin-top: 22px; }
+    .v-b h1 .l3::before { content: ""; width: 64px; height: 2px; background: var(--color-gold); flex: none; }
+    .v-b .eyebrow { display: none; }
+    @media (max-width: 640px) { .v-b h1 .l2 { padding-left: .5em; } .v-b h1 .l3 { font-size: .3em; gap: 12px; } .v-b h1 .l3::before { width: 36px; } }
+
+    /* ---------- C : enseigne de rôtisserie ---------- */
+    .v-c .hero-grid { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+    .v-c .hero-logo { display: none; }
+    .v-c .eyebrow { display: none; }
+    .v-c .sign {
+      display: inline-flex; flex-direction: column; align-items: center;
+      padding: 28px clamp(20px, 5vw, 56px) 30px;
+      border: 2px solid rgba(242,194,0,.55); border-radius: 26px;
+      box-shadow: inset 0 0 0 6px rgba(17,14,12,.6), inset 0 0 0 7px rgba(242,194,0,.25), 0 30px 60px -30px rgba(239,122,26,.6);
+      background: rgba(17,14,12,.55); backdrop-filter: blur(4px);
+      margin-bottom: var(--space-4);
+    }
+    .v-c h1 { margin: 0; line-height: 1; }
+    .v-c h1 .top, .v-c h1 .bottom { display: block; font-size: clamp(1.1rem, 2.4vw, 1.6rem); font-style: italic; color: var(--color-cream); font-weight: 600; }
+    .v-c h1 .main {
+      display: block; font-size: clamp(3rem, 10vw, 7rem); text-transform: uppercase; letter-spacing: .02em;
+      background: linear-gradient(180deg, #ffd24a 10%, #ef7a1a 60%, #d94a2b 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      margin: 8px 0 10px;
+    }
+    .v-c .stars { display: flex; align-items: center; gap: 14px; color: var(--color-gold); font-size: .8rem; font-weight: 800; letter-spacing: .3em; text-transform: uppercase; }
+    .v-c .stars::before, .v-c .stars::after { content: ""; width: 40px; height: 1px; background: currentColor; opacity: .6; }
+    .v-c .hero-lead { margin-inline: auto; }
+    .v-c .hero-actions { justify-content: center; }
+    .v-c.hero::before { background: radial-gradient(60% 55% at 50% 45%, rgba(239,122,26,.25), transparent 65%), linear-gradient(180deg, rgba(17,14,12,.75), rgba(17,14,12,.9) 70%, var(--color-bg)); }
+  </style>
+</head>
+<body>
+
+  <!-- ===== ACTUEL ===== -->
+  <div class="variant-label">Actuel <span>pour comparer</span></div>
+  <section class="hero demo">
+    <div class="hero-bg" aria-hidden="true"><img src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/cd8d0061-0386-41b5-9844-e7681abdd129/l222,t0,w1157,h1157/image.jpg" alt=""></div>
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="tricolore" aria-hidden="true"><i></i><i></i><i></i></span>Rôtisserie artisanale · Lésigny</span>
+        <h1>Le poulet rôti, <em>lentement</em>, au feu de nos broches.</h1>
+        <p class="hero-lead">Viande fraîche, marinades maison et accompagnements cuisinés chaque jour. Sur place ou à emporter, 7 jours sur 7.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="carte.html">Découvrir la carte</a><a class="btn btn-ghost" href="tel:+33782609391">07 82 60 93 91</a></div>
+      </div>
+      <div class="hero-logo"><img src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/b29b2cc9-3884-4f99-9ecf-bd4ba9dac4b9/l0,t0,w809,h746/image-683x630.png" alt=""></div>
+    </div>
+  </section>
+
+  <!-- ===== A ===== -->
+  <div class="variant-label">Option A · Centré <span>logo au-dessus, titre au centre, grand et posé</span></div>
+  <section class="hero demo v-a">
+    <div class="hero-bg" aria-hidden="true"><img src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/cd8d0061-0386-41b5-9844-e7681abdd129/l222,t0,w1157,h1157/image.jpg" alt=""></div>
+    <div class="container hero-grid">
+      <div class="hero-logo"><img src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/b29b2cc9-3884-4f99-9ecf-bd4ba9dac4b9/l0,t0,w809,h746/image-375x346.png" alt=""></div>
+      <div>
+        <span class="eyebrow"><span class="tricolore" aria-hidden="true"><i></i><i></i><i></i></span>Rôtisserie artisanale · Lésigny</span>
+        <h1>Le poulet rôti<span class="sub">lentement, au feu de nos broches</span></h1>
+        <p class="hero-lead">Viande fraîche, marinades maison et accompagnements cuisinés chaque jour. Sur place ou à emporter, 7 jours sur 7.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="carte.html">Découvrir la carte</a><a class="btn btn-ghost" href="tel:+33782609391">07 82 60 93 91</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== B ===== -->
+  <div class="variant-label">Option B · Éditorial <span>titre en escalier, aligné à gauche, très magazine</span></div>
+  <section class="hero demo v-b">
+    <div class="hero-bg" aria-hidden="true"><img src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/cd8d0061-0386-41b5-9844-e7681abdd129/l222,t0,w1157,h1157/image.jpg" alt=""></div>
+    <div class="container hero-grid">
+      <div>
+        <h1><span class="l1">Rôti à la broche,</span><span class="l2">lentement.</span><span class="l3">Artisanal · Lésigny</span></h1>
+        <p class="hero-lead">Viande fraîche, marinades maison et accompagnements cuisinés chaque jour. Sur place ou à emporter, 7 jours sur 7.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="carte.html">Découvrir la carte</a><a class="btn btn-ghost" href="tel:+33782609391">07 82 60 93 91</a></div>
+      </div>
+      <div class="hero-logo"><img src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/b29b2cc9-3884-4f99-9ecf-bd4ba9dac4b9/l0,t0,w809,h746/image-683x630.png" alt=""></div>
+    </div>
+  </section>
+
+  <!-- ===== C ===== -->
+  <div class="variant-label">Option C · Enseigne <span>titre encadré comme l'enseigne d'une rôtisserie</span></div>
+  <section class="hero demo v-c">
+    <div class="hero-bg" aria-hidden="true"><img src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/cd8d0061-0386-41b5-9844-e7681abdd129/l222,t0,w1157,h1157/image.jpg" alt=""></div>
+    <div class="container hero-grid">
+      <div>
+        <div class="sign">
+          <span class="stars">Lésigny · 77</span>
+          <h1><span class="top">Le vrai</span><span class="main">Poulet rôti</span><span class="bottom">au feu de nos broches</span></h1>
+        </div>
+        <p class="hero-lead">Viande fraîche, marinades maison et accompagnements cuisinés chaque jour. Sur place ou à emporter, 7 jours sur 7.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="carte.html">Découvrir la carte</a><a class="btn btn-ghost" href="tel:+33782609391">07 82 60 93 91</a></div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
