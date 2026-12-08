@@ -128,6 +128,41 @@
     img.addEventListener("error", function () { img.style.visibility = "hidden"; }, { once: true });
   });
 
+  /* ---- Carte : chargée seulement après consentement ---- */
+  var MAP_KEY = "jannah-consent-carte";
+  var mapBox = document.querySelector("[data-map]");
+  if (mapBox) {
+    var placeholderHTML = mapBox.innerHTML;
+    var revokeWrap = document.querySelector("[data-map-revoke-wrap]");
+    var store = {
+      get: function () { try { return localStorage.getItem(MAP_KEY); } catch (e) { return null; } },
+      set: function (v) { try { v ? localStorage.setItem(MAP_KEY, v) : localStorage.removeItem(MAP_KEY); } catch (e) {} }
+    };
+    var showMap = function (focus) {
+      var frame = document.createElement("iframe");
+      frame.src = mapBox.getAttribute("data-map-src");
+      frame.title = mapBox.getAttribute("data-map-title");
+      frame.loading = "lazy";
+      frame.referrerPolicy = "no-referrer";
+      mapBox.innerHTML = "";
+      mapBox.appendChild(frame);
+      if (revokeWrap) revokeWrap.hidden = false;
+      if (focus) frame.focus();
+    };
+    var showPlaceholder = function () {
+      mapBox.innerHTML = placeholderHTML;
+      if (revokeWrap) revokeWrap.hidden = true;
+      var btn = mapBox.querySelector("[data-map-accept]");
+      if (btn) btn.focus();
+    };
+    mapBox.addEventListener("click", function (e) {
+      if (e.target.closest("[data-map-accept]")) { store.set("accepte"); showMap(true); }
+    });
+    var revokeBtn = document.querySelector("[data-map-revoke]");
+    if (revokeBtn) revokeBtn.addEventListener("click", function () { store.set(null); showPlaceholder(); });
+    if (store.get() === "accepte") showMap(false);
+  }
+
   /* ---- Année du footer ---- */
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();

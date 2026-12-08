@@ -300,9 +300,22 @@
           </div>
         </div>
 
-        <div class="reveal" style="margin-top:var(--space-3);border-radius:var(--radius);overflow:hidden;border:1px solid var(--color-border);aspect-ratio:21/8;min-height:260px">
-          <iframe title="Carte : La Rôtisserie de Jannah, Centre Commercial du Parc à Lésigny" loading="lazy" style="width:100%;height:100%;border:0;filter:grayscale(.3) contrast(1.05)" src="https://www.openstreetmap.org/export/embed.html?bbox=2.6017%2C48.7368%2C2.6117%2C48.7408&amp;layer=mapnik&amp;marker=48.738829%2C2.606704"></iframe>
+        <!-- Carte interactive : aucun contenu tiers n'est chargé avant le consentement du visiteur -->
+        <div class="map-consent reveal" data-map
+             data-map-src="https://www.openstreetmap.org/export/embed.html?bbox=2.6017%2C48.7368%2C2.6117%2C48.7408&amp;layer=mapnik&amp;marker=48.738829%2C2.606704"
+             data-map-title="Carte : La Rôtisserie de Jannah, Centre Commercial du Parc à Lésigny">
+          <div class="map-placeholder">
+            <svg class="icon map-placeholder-icon" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>
+            <p class="map-placeholder-title">Carte interactive désactivée</p>
+            <p class="map-placeholder-text">Cette carte est fournie par un service tiers (OpenStreetMap). En l'affichant, vous acceptez que ce service reçoive votre adresse IP et puisse déposer des cookies sur votre appareil.</p>
+            <div class="map-placeholder-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-map-accept>J'accepte et j'affiche la carte</button>
+            </div>
+          </div>
         </div>
+        <p class="map-revoke" data-map-revoke-wrap hidden>
+          <button type="button" class="link-button" data-map-revoke>Retirer mon consentement pour la carte</button>
+        </p>
       </div>
     </section>
   </main>
