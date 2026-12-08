@@ -1,0 +1,133 @@
+(function () {
+  "use strict";
+
+  /* ---- Header: état au scroll ---- */
+  var header = document.querySelector(".site-header");
+  var onScroll = function () {
+    if (header) header.classList.toggle("is-scrolled", window.scrollY > 8);
+  };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* ---- Menu mobile ---- */
+  var toggle = document.querySelector(".menu-toggle");
+  var nav = document.getElementById("site-nav");
+  if (toggle && nav) {
+    var setOpen = function (open) {
+      nav.classList.toggle("is-open", open);
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+    };
+    toggle.addEventListener("click", function () {
+      setOpen(toggle.getAttribute("aria-expanded") !== "true");
+    });
+    nav.addEventListener("click", function (e) {
+      if (e.target.closest("a")) setOpen(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) { setOpen(false); toggle.focus(); }
+    });
+  }
+
+  /* ---- Ouvert / fermé (heure de Paris) ---- */
+  // Horaires : tous les jours 11:00–14:00 et 18:00–22:00
+  var SLOTS = [[11 * 60, 14 * 60], [18 * 60, 22 * 60]];
+  function parisNow() {
+    try {
+      var parts = new Intl.DateTimeFormat("fr-FR", {
+        timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", weekday: "short", hourCycle: "h23"
+      }).formatToParts(new Date());
+      var get = function (t) { return (parts.find(function (p) { return p.type === t; }) || {}).value; };
+      var days = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
+      return { minutes: parseInt(get("hour"), 10) * 60 + parseInt(get("minute"), 10), day: days.indexOf(get("weekday")) };
+    } catch (e) {
+      var d = new Date();
+      return { minutes: d.getHours() * 60 + d.getMinutes(), day: d.getDay() };
+    }
+  }
+  function fmt(m) { var h = Math.floor(m / 60), mm = m % 60; return h + "h" + (mm ? String(mm).padStart(2, "0") : ""); }
+
+  var now = parisNow();
+  var status = { open: false, text: "" };
+  for (var i = 0; i < SLOTS.length; i++) {
+    if (now.minutes >= SLOTS[i][0] && now.minutes < SLOTS[i][1]) {
+      status = { open: true, text: "Ouvert · jusqu'à " + fmt(SLOTS[i][1]) };
+      break;
+    }
+  }
+  if (!status.open) {
+    var next = SLOTS.find(function (s) { return now.minutes < s[0]; });
+    status.text = next ? "Fermé · ouvre à " + fmt(next[0]) : "Fermé · ouvre demain à " + fmt(SLOTS[0][0]);
+  }
+  document.querySelectorAll("[data-open-status]").forEach(function (el) {
+    el.textContent = status.text;
+    el.classList.add(status.open ? "is-open" : "is-closed");
+  });
+  var todayRow = document.querySelector('.hours tr[data-day="' + now.day + '"]');
+  if (todayRow) {
+    todayRow.classList.add("is-today");
+    var th = todayRow.querySelector("th");
+    if (th) th.insertAdjacentHTML("beforeend", ' <span class="sr-only">(aujourd\'hui)</span>');
+  }
+
+  /* ---- Apparition au scroll ---- */
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reveals = document.querySelectorAll(".reveal");
+  if (!reduce && "IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("is-visible"); io.unobserve(en.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    reveals.forEach(function (el, idx) {
+      el.style.transitionDelay = (Math.min(idx % 4, 3) * 70) + "ms";
+      io.observe(el);
+    });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("is-visible"); });
+  }
+
+  /* ---- Bouton flottant : masqué quand la cible est visible ---- */
+  var fab = document.querySelector(".fab-carte");
+  var fabHideTarget = document.querySelector("[data-fab-hide]");
+  if (fab && fabHideTarget && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      fab.classList.toggle("is-hidden", entries[0].isIntersecting);
+    }).observe(fabHideTarget);
+  }
+
+  /* ---- Page carte : catégorie active ---- */
+  var catLinks = document.querySelectorAll(".cat-nav a");
+  if (catLinks.length && "IntersectionObserver" in window) {
+    var byId = {};
+    catLinks.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
+    var setActive = function (id) {
+      catLinks.forEach(function (a) {
+        var on = a === byId[id];
+        a.classList.toggle("is-active", on);
+        if (on) {
+          a.setAttribute("aria-current", "true");
+          var list = a.closest("ul");
+          if (list) list.scrollTo({ left: a.offsetLeft - 20, behavior: reduce ? "auto" : "smooth" });
+        } else {
+          a.removeAttribute("aria-current");
+        }
+      });
+    };
+    var secIo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) setActive(en.target.id); });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    Object.keys(byId).forEach(function (id) {
+      var sec = document.getElementById(id);
+      if (sec) secIo.observe(sec);
+    });
+  }
+
+  /* ---- Images : repli élégant si une photo ne charge pas ---- */
+  document.querySelectorAll("img[data-fallback]").forEach(function (img) {
+    img.addEventListener("error", function () { img.style.visibility = "hidden"; }, { once: true });
+  });
+
+  /* ---- Année du footer ---- */
+  document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+})();
