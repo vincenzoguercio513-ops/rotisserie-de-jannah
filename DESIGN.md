@@ -29,6 +29,10 @@ Le jaune et le bleu-blanc-rouge restent dans le logo, pas dans l'interface.
 - Rayon : 3 px partout (photos, boutons, champs). Aucune ombre décorative.
 - Listes de plats : photo carrée + nom, points de conduite, prix ; description en dessous.
 
+## Horaires et commande
+- Les horaires étant identiques tous les jours, ils s'affichent en deux créneaux (Midi / Soir), pas en tableau de 7 lignes.
+- L'adresse est à côté du plan ; la commande a son propre bandeau avec le numéro en très grand.
+
 ## Mouvement
 Aucune animation d'apparition. Seuls les états de survol / focus changent (couleur, soulignement).
 

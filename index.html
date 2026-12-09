@@ -18,7 +18,7 @@
   <link rel="preload" href="assets/fonts/playfair-display-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/karla-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css">
-  <link rel="stylesheet" href="assets/styles.css?v=7">
+  <link rel="stylesheet" href="assets/styles.css?v=8">
 
   <script type="application/ld+json">
   {
@@ -151,60 +151,54 @@
     </section>
 
     <section class="section papier" id="infos" aria-labelledby="titre-infos">
-      <div class="wrap">
-        <div class="titre-section">
-          <h2 id="titre-infos">Horaires et accès</h2>
-          <p><span class="statut" data-open-status>Ouvert 7 jours sur 7</span></p>
+      <div class="wrap venir">
+        <div class="venir-horaires">
+          <h2 id="titre-infos">Horaires</h2>
+          <p class="venir-jours">Tous les jours, du lundi au dimanche.</p>
+          <dl class="services">
+            <div><dt>Midi</dt><dd>11h – 14h</dd></div>
+            <div><dt>Soir</dt><dd>18h – 22h</dd></div>
+          </dl>
+          <p class="statut" data-open-status>Ouvert 7 jours sur 7</p>
         </div>
 
-        <div class="infos">
-          <div>
-            <h3>Horaires</h3>
-            <table class="horaires">
-              <caption class="sr-only">Horaires d'ouverture, identiques tous les jours</caption>
-              <tbody>
-                <tr data-day="1"><th scope="row">Lundi</th><td>11h–14h · 18h–22h</td></tr>
-                <tr data-day="2"><th scope="row">Mardi</th><td>11h–14h · 18h–22h</td></tr>
-                <tr data-day="3"><th scope="row">Mercredi</th><td>11h–14h · 18h–22h</td></tr>
-                <tr data-day="4"><th scope="row">Jeudi</th><td>11h–14h · 18h–22h</td></tr>
-                <tr data-day="5"><th scope="row">Vendredi</th><td>11h–14h · 18h–22h</td></tr>
-                <tr data-day="6"><th scope="row">Samedi</th><td>11h–14h · 18h–22h</td></tr>
-                <tr data-day="0"><th scope="row">Dimanche</th><td>11h–14h · 18h–22h</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div>
-            <h3>Adresse</h3>
-            <address>Centre Commercial du Parc<br>Rue d'Artois<br>77150 Lésigny</address>
-            <p>Sur place ou à emporter.</p>
-            <a class="lien" href="https://www.google.com/maps/dir/?api=1&amp;destination=48.738829,2.606704" target="_blank" rel="noopener">Itinéraire</a>
-          </div>
-          <div>
-            <h3>Commander</h3>
-            <p>Par téléphone, on vous prépare tout à emporter.</p>
-            <ul class="contacts">
-              <li><a href="tel:+33782609391">07 82 60 93 91</a></li>
-              <li><a href="mailto:larotisseriedejannah@gmail.com">larotisseriedejannah@<wbr>gmail.com</a></li>
-            </ul>
-            <div class="reseaux">
-              <a href="https://www.instagram.com/larotisseriedejannah" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
-              <a href="https://www.facebook.com/share/1EoVRNadif/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#facebook"/></svg></a>
+        <div class="venir-adresse">
+          <h2>Adresse</h2>
+          <address>Centre Commercial du Parc<br>Rue d'Artois, 77150 Lésigny</address>
+          <p class="venir-note">Sur place ou à emporter. <a class="lien" href="https://www.google.com/maps/dir/?api=1&amp;destination=48.738829,2.606704" target="_blank" rel="noopener">Itinéraire</a></p>
+
+          <div class="plan" data-map
+               data-map-src="https://www.openstreetmap.org/export/embed.html?bbox=2.6017%2C48.7368%2C2.6117%2C48.7408&amp;layer=mapnik&amp;marker=48.738829%2C2.606704"
+               data-map-title="Plan : La Rôtisserie de Jannah, Centre Commercial du Parc à Lésigny">
+            <div class="plan-message">
+              <strong>Plan désactivé</strong>
+              <p>Le plan est fourni par un service tiers (OpenStreetMap). En l'affichant, vous acceptez que ce service reçoive votre adresse IP et puisse déposer des cookies sur votre appareil.</p>
+              <button type="button" class="btn btn-plein btn-petit" data-map-accept>J'accepte et j'affiche le plan</button>
             </div>
           </div>
+          <p class="plan-retrait" data-map-revoke-wrap hidden>
+            <button type="button" class="bouton-texte" data-map-revoke>Retirer mon consentement pour le plan</button>
+          </p>
         </div>
+      </div>
+    </section>
 
-        <div class="plan" data-map
-             data-map-src="https://www.openstreetmap.org/export/embed.html?bbox=2.6017%2C48.7368%2C2.6117%2C48.7408&amp;layer=mapnik&amp;marker=48.738829%2C2.606704"
-             data-map-title="Plan : La Rôtisserie de Jannah, Centre Commercial du Parc à Lésigny">
-          <div class="plan-message">
-            <strong>Plan désactivé</strong>
-            <p>Le plan est fourni par un service tiers (OpenStreetMap). En l'affichant, vous acceptez que ce service reçoive votre adresse IP et puisse déposer des cookies sur votre appareil.</p>
-            <button type="button" class="btn btn-plein btn-petit" data-map-accept>J'accepte et j'affiche le plan</button>
-          </div>
+    <section class="commander" aria-labelledby="titre-commander">
+      <div class="wrap">
+        <div>
+          <h2 id="titre-commander">Commander</h2>
+          <p>Appelez-nous, on vous prépare tout à emporter.</p>
         </div>
-        <p class="plan-retrait" data-map-revoke-wrap hidden>
-          <button type="button" class="bouton-texte" data-map-revoke>Retirer mon consentement pour le plan</button>
-        </p>
+        <div class="commander-contact">
+          <a class="numero" href="tel:+33782609391">07 82 60 93 91</a>
+          <p class="commander-autres">
+            <a href="mailto:larotisseriedejannah@gmail.com">larotisseriedejannah@<wbr>gmail.com</a>
+            <span class="reseaux">
+              <a href="https://www.instagram.com/larotisseriedejannah" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
+              <a href="https://www.facebook.com/share/1EoVRNadif/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#facebook"/></svg></a>
+            </span>
+          </p>
+        </div>
       </div>
     </section>
   </main>
@@ -212,10 +206,6 @@
   <footer class="pied">
     <div class="wrap">
       <div><strong>La Rôtisserie de Jannah</strong>, Centre Commercial du Parc, 77150 Lésigny<br>© <span data-year>2026</span>. Tous droits réservés.</div>
-      <div class="reseaux">
-        <a href="https://www.instagram.com/larotisseriedejannah" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
-        <a href="https://www.facebook.com/share/1EoVRNadif/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#facebook"/></svg></a>
-      </div>
     </div>
   </footer>
 
