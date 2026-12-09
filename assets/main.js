@@ -2,7 +2,7 @@
   "use strict";
 
   /* ---- Header: état au scroll ---- */
-  var header = document.querySelector(".site-header");
+  var header = document.querySelector(".entete");
   var onScroll = function () {
     if (header) header.classList.toggle("is-scrolled", window.scrollY > 8);
   };
@@ -16,7 +16,6 @@
     var setOpen = function (open) {
       nav.classList.toggle("is-open", open);
       toggle.setAttribute("aria-expanded", String(open));
-      toggle.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
     };
     toggle.addEventListener("click", function () {
       setOpen(toggle.getAttribute("aria-expanded") !== "true");
@@ -63,7 +62,7 @@
     el.textContent = status.text;
     el.classList.add(status.open ? "is-open" : "is-closed");
   });
-  var todayRow = document.querySelector('.hours tr[data-day="' + now.day + '"]');
+  var todayRow = document.querySelector('tr[data-day="' + now.day + '"]');
   if (todayRow) {
     todayRow.classList.add("is-today");
     var th = todayRow.querySelector("th");
@@ -88,7 +87,7 @@
   }
 
   /* ---- Bouton flottant : masqué quand la cible est visible ---- */
-  var fab = document.querySelector(".fab-carte");
+  var fab = document.querySelector(".appel-mobile");
   var fabHideTarget = document.querySelector("[data-fab-hide]");
   if (fab && fabHideTarget && "IntersectionObserver" in window) {
     new IntersectionObserver(function (entries) {
@@ -97,7 +96,7 @@
   }
 
   /* ---- Page carte : catégorie active ---- */
-  var catLinks = document.querySelectorAll(".cat-nav a");
+  var catLinks = document.querySelectorAll(".rubriques a");
   if (catLinks.length && "IntersectionObserver" in window) {
     var byId = {};
     catLinks.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });

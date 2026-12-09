@@ -7,7 +7,7 @@
   <meta name="description" content="La Rôtisserie de Jannah à Lésigny (77) : poulets rôtis lentement à la broche, saucisses, accompagnements et desserts faits maison. Sur place ou à emporter, 7j/7.">
   <!-- Maquette de refonte : retirer cette ligne lors de la mise en ligne officielle -->
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#110e0c">
+  <meta name="theme-color" content="#151210">
   <meta property="og:title" content="La Rôtisserie de Jannah · Lésigny">
   <meta property="og:description" content="Poulets rôtis à la broche, faits maison. Sur place ou à emporter, 7j/7.">
   <meta property="og:type" content="restaurant">
@@ -18,7 +18,7 @@
   <link rel="preload" href="assets/fonts/playfair-display-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/karla-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css">
-  <link rel="stylesheet" href="assets/styles.css?v=6">
+  <link rel="stylesheet" href="assets/styles.css?v=7">
 
   <script type="application/ld+json">
   {
@@ -49,216 +49,118 @@
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="La Rôtisserie de Jannah, accueil">
-        <img src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/b29b2cc9-3884-4f99-9ecf-bd4ba9dac4b9/l0,t0,w809,h746/image-375x346.png" alt="" width="46" height="46">
-        <span class="brand-name"><small>La Rôtisserie</small>de Jannah</span>
+  <header class="entete">
+    <div class="wrap">
+      <a class="marque" href="index.html">
+        <img src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/b29b2cc9-3884-4f99-9ecf-bd4ba9dac4b9/l0,t0,w809,h746/image-375x346.png" alt="" width="48" height="44">
+        <span>La Rôtisserie de Jannah</span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu">
-        <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg>
-      </button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="nav" id="site-nav" aria-label="Navigation principale">
         <a href="index.html" aria-current="page">Accueil</a>
         <a href="carte.html">La carte</a>
         <a href="#formules">Formules</a>
-        <a href="#infos">Horaires &amp; accès</a>
-        <a class="btn btn-primary btn-sm" href="tel:+33782609391">
-          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
-          Commander
-        </a>
+        <a href="#infos">Horaires et accès</a>
+        <a class="btn btn-plein btn-petit" href="tel:+33782609391">Appeler</a>
       </nav>
     </div>
   </header>
 
   <main id="contenu">
-    <!-- ============ HERO ============ -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-bg" aria-hidden="true">
+    <section class="accueil" aria-labelledby="titre-accueil">
+      <div class="accueil-fond" aria-hidden="true">
         <img src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/cd8d0061-0386-41b5-9844-e7681abdd129/l222,t0,w1157,h1157/image.jpg" alt="" fetchpriority="high">
       </div>
-      <div class="container hero-grid hero-centered">
-        <div class="hero-logo">
-          <img src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/b29b2cc9-3884-4f99-9ecf-bd4ba9dac4b9/l0,t0,w809,h746/image-375x346.png" alt="Logo de La Rôtisserie de Jannah : un coq flamboyant aux couleurs de la France" width="375" height="346">
+      <div class="wrap">
+        <img class="accueil-logo" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/b29b2cc9-3884-4f99-9ecf-bd4ba9dac4b9/l0,t0,w809,h746/image-375x346.png" alt="Logo de La Rôtisserie de Jannah, un coq aux couleurs de la France" width="150" height="138">
+        <h1 id="titre-accueil">Le poulet rôti</h1>
+        <p class="accroche">lentement, au feu de nos broches</p>
+        <p class="accueil-texte">Viande fraîche, marinades maison et accompagnements cuisinés chaque jour. Sur place ou à emporter, 7 jours sur 7.</p>
+        <div class="accueil-actions" data-fab-hide>
+          <a class="btn btn-plein" href="carte.html">Découvrir la carte</a>
+          <a class="btn btn-trait" href="tel:+33782609391">07 82 60 93 91</a>
         </div>
+        <p class="accueil-infos">
+          <span class="statut" data-open-status role="status">11h–14h et 18h–22h</span>
+          <span>Centre Commercial du Parc, Lésigny</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section papier" id="formules" aria-labelledby="titre-formules">
+      <div class="wrap">
+        <div class="titre-section">
+          <h2 id="titre-formules">Formules</h2>
+          <p>Plat, accompagnement et boisson.</p>
+        </div>
+        <ul class="formules">
+          <li class="formule">
+            <img loading="lazy" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/08b6ccec-2d94-4a67-99a7-0b258fb249cf/l197,t0,w1207,h1207/image-375x375.jpg" alt="Cuisse de poulet rôtie avec frites" width="375" height="375">
+            <div>
+              <div class="ligne-prix"><h3>Cuisse</h3><span class="prix">7,90 €</span></div>
+              <p>1 cuisse de poulet, 1 accompagnement, 1 boisson</p>
+            </div>
+          </li>
+          <li class="formule">
+            <img loading="lazy" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/8fa9f415-8f77-47fa-9b46-b857b65f849c/l187,t0,w1227,h1227/image-375x375.jpg" alt="Demi-poulet rôti et son accompagnement" width="375" height="375">
+            <div>
+              <div class="ligne-prix"><h3>½ Poulet</h3><span class="prix">9,90 €</span></div>
+              <p>½ poulet, 1 accompagnement, 1 boisson</p>
+            </div>
+          </li>
+          <li class="formule">
+            <img loading="lazy" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/cd8d0061-0386-41b5-9844-e7681abdd129/l222,t0,w1157,h1157/image-375x375.jpg" alt="Poulet entier rôti à la broche" width="375" height="375">
+            <div>
+              <div class="ligne-prix"><h3>Poulet</h3><span class="prix">18,90 €</span></div>
+              <p>1 poulet entier, 2 accompagnements, 2 boissons</p>
+            </div>
+          </li>
+          <li class="formule">
+            <img loading="lazy" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/28fe0e8a-a01e-407d-8b6a-fab0d4b000a6/l0,t39,w1000,h1000/image-375x375.jpg" alt="Deux poulets entiers avec accompagnements" width="375" height="375">
+            <div>
+              <div class="ligne-prix"><h3>Famille</h3><span class="prix">38,90 €</span></div>
+              <p>2 poulets entiers, 4 accompagnements, 4 boissons</p>
+            </div>
+          </li>
+          <li class="formule">
+            <img loading="lazy" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/ea591a94-39de-4627-accf-0c5438b57b7a/l117,t31,w847,h847/image-375x375.jpg" alt="Menu enfant : nuggets, frites et Capri-Sun" width="375" height="375">
+            <div>
+              <div class="ligne-prix"><h3>Enfant</h3><span class="prix">5 €</span></div>
+              <p>4 nuggets et frites maison, 1 Capri-Sun ou 1 compote</p>
+            </div>
+          </li>
+        </ul>
+        <p class="suite">Poulets à la pièce, saucisses, accompagnements, sauces et desserts : <a class="lien" href="carte.html">voir toute la carte</a>.</p>
+      </div>
+    </section>
+
+    <section class="section sombre" aria-labelledby="titre-maison">
+      <div class="wrap maison">
+        <img loading="lazy" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/28fe0e8a-a01e-407d-8b6a-fab0d4b000a6/l0,t39,w1000,h1000/image-768x768.jpg" alt="Poulets rôtis, frites et sauces maison sur la table" width="768" height="768">
         <div>
-          <span class="eyebrow"><span class="tricolore" aria-hidden="true"><i></i><i></i><i></i></span>Rôtisserie artisanale · Lésigny</span>
-          <h1 id="hero-title">Le poulet rôti<span class="sub">lentement, au feu de nos broches</span></h1>
-          <p class="hero-lead">Viande fraîche, marinades maison et accompagnements cuisinés chaque jour. Sur place ou à emporter, 7 jours sur 7.</p>
-          <div class="hero-actions" data-fab-hide>
-            <a class="btn btn-primary" href="carte.html">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#book"/></svg>
-              Découvrir la carte
-            </a>
-            <a class="btn btn-ghost" href="tel:+33782609391">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
-              07 82 60 93 91
-            </a>
-          </div>
-          <div class="hero-meta">
-            <span class="open-badge" data-open-status role="status">Horaires : 11h–14h · 18h–22h</span>
-            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>Centre Commercial du Parc</span>
-          </div>
+          <h2 id="titre-maison">Chez Jannah</h2>
+          <p>Notre équipe s'engage à vous servir les meilleurs plats de la rôtisserie. Chaque recette est préparée avec soin, en semaine ou le week-end, pour le déjeuner au bureau, entre amis ou en famille.</p>
+          <p>Marinade douce ou piquante, sauce verte à l'ail ou sauce chien : chacun compose son assiette.</p>
+          <dl class="points">
+            <div><dt>Viande fraîche</dt><dd>Des poulets frais, préparés sur place.</dd></div>
+            <div><dt>Rôtie lentement</dt><dd>Toutes nos viandes cuisent doucement au feu de nos rôtissoires.</dd></div>
+            <div><dt>Fait maison</dt><dd>Frites, pâtes, riz, sauces et desserts.</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <!-- ============ VALEURS ============ -->
-    <section class="section theme-light" aria-labelledby="valeurs-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="kicker">Notre savoir-faire</span>
-            <h2 id="valeurs-title">Une rôtisserie, trois promesses</h2>
-          </div>
-          <p>Chaque recette est préparée avec soin, pour une vraie explosion de saveurs — en semaine ou le week-end, au bureau, entre amis ou en famille.</p>
-        </div>
-        <div class="values">
-          <article class="value reveal">
-            <div class="value-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#drumstick"/></svg></div>
-            <h3>Viande fraîche</h3>
-            <p>Des poulets sélectionnés et préparés sur place, jamais congelés, marinés selon nos recettes.</p>
-          </article>
-          <article class="value reveal">
-            <div class="value-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#flame"/></svg></div>
-            <h3>Rôtie lentement</h3>
-            <p>L'ensemble de nos viandes tourne doucement au feu de nos rôtissoires : peau dorée, chair fondante.</p>
-          </article>
-          <article class="value reveal">
-            <div class="value-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chef"/></svg></div>
-            <h3>Fait maison</h3>
-            <p>Frites, pâtes, riz, sauces et desserts : tout est cuisiné chez nous, chaque jour.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ FORMULES ============ -->
-    <section class="section section-alt" id="formules" aria-labelledby="formules-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="kicker">Nos formules</span>
-            <h2 id="formules-title">Le repas complet, sans réfléchir</h2>
-          </div>
-        </div>
-
-        <div class="formules">
-          <article class="formule reveal">
-            <div class="formule-media">
-              <img loading="lazy" data-fallback src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/08b6ccec-2d94-4a67-99a7-0b258fb249cf/l197,t0,w1207,h1207/image-375x375.jpg" alt="Cuisse de poulet rôtie avec frites" width="375" height="375">
-              <span class="price-tag">7,90 €</span>
-            </div>
-            <div class="formule-body">
-              <h3>Formule Cuisse</h3>
-              <ul><li>1 cuisse de poulet</li><li>1 accompagnement</li><li>1 boisson</li></ul>
-            </div>
-          </article>
-
-          <article class="formule reveal">
-            <div class="formule-media">
-              <img loading="lazy" data-fallback src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/8fa9f415-8f77-47fa-9b46-b857b65f849c/l187,t0,w1227,h1227/image-375x375.jpg" alt="Demi-poulet rôti et son accompagnement" width="375" height="375">
-              <span class="price-tag">9,90 €</span>
-            </div>
-            <div class="formule-body">
-              <h3>Formule ½ Poulet</h3>
-              <ul><li>½ poulet rôti</li><li>1 accompagnement</li><li>1 boisson</li></ul>
-            </div>
-          </article>
-
-          <article class="formule reveal">
-            <div class="formule-media">
-              <img loading="lazy" data-fallback src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/cd8d0061-0386-41b5-9844-e7681abdd129/l222,t0,w1157,h1157/image-375x375.jpg" alt="Poulet entier rôti à la broche" width="375" height="375">
-              <span class="price-tag">18,90 €</span>
-            </div>
-            <div class="formule-body">
-              <h3>Formule Poulet</h3>
-              <ul><li>1 poulet entier</li><li>2 accompagnements</li><li>2 boissons</li></ul>
-            </div>
-          </article>
-
-          <article class="formule is-featured reveal">
-            <div class="formule-media">
-              <img loading="lazy" data-fallback src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/28fe0e8a-a01e-407d-8b6a-fab0d4b000a6/l0,t39,w1000,h1000/image-375x375.jpg" alt="Deux poulets entiers avec accompagnements pour la famille" width="375" height="375">
-              <span class="ribbon">Pour 4</span>
-              <span class="price-tag">38,90 €</span>
-            </div>
-            <div class="formule-body">
-              <h3>Formule Famille</h3>
-              <ul><li>2 poulets entiers</li><li>4 accompagnements</li><li>4 boissons</li></ul>
-            </div>
-          </article>
-
-          <article class="formule reveal">
-            <div class="formule-media">
-              <img loading="lazy" data-fallback src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/ea591a94-39de-4627-accf-0c5438b57b7a/l117,t31,w847,h847/image-375x375.jpg" alt="Menu enfant : nuggets, frites et Capri-Sun" width="375" height="375">
-              <span class="price-tag">5 €</span>
-            </div>
-            <div class="formule-body">
-              <h3>Formule Enfant</h3>
-              <ul><li>4 nuggets &amp; frites maison</li><li>1 Capri-Sun ou 1 compote</li></ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ L'ESPRIT ============ -->
-    <section class="section" aria-labelledby="esprit-title">
-      <div class="container split">
-        <figure class="split-media reveal" style="margin:0">
-          <img loading="lazy" data-fallback src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/28fe0e8a-a01e-407d-8b6a-fab0d4b000a6/l0,t39,w1000,h1000/image-768x768.jpg" alt="Poulets rôtis et accompagnements maison, prêts à partager" width="768" height="768">
-          <figcaption>Ambiance conviviale, assiettes généreuses</figcaption>
-        </figure>
-        <div class="reveal">
-          <span class="kicker">Chez Jannah</span>
-          <h2 id="esprit-title">Une expérience culinaire tournée vers la qualité</h2>
-          <p>Notre équipe s'engage à vous servir les meilleurs plats de la rôtisserie. Une adresse de quartier, généreuse et sans chichis, où l'on vient chercher le poulet du dimanche… tous les jours de la semaine.</p>
-          <p>Marinade <strong>douce</strong> ou <strong>piquante</strong>, sauce verte à l'ail ou sauce chien : composez votre assiette comme vous l'aimez.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ BANDEAU CARTE ============ -->
-    <section class="section" style="padding-top:0" aria-labelledby="carte-title">
-      <div class="container">
-        <div class="carte-cta reveal">
-          <div>
-            <span class="kicker" style="color:var(--color-gold)">La carte</span>
-            <h2 id="carte-title">Poulets, saucisses, accompagnements &amp; desserts maison</h2>
-            <p>Toute notre carte en photos, avec les prix. Choisissez, appelez, on vous le prépare.</p>
-            <a class="btn btn-primary" href="carte.html">
-              Ouvrir la carte
-              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg>
-            </a>
-          </div>
-          <div class="carte-thumbs" aria-hidden="true">
-            <img loading="lazy" data-fallback alt="" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/c86294dd-2f50-4672-9bec-946978904fa8/l94,t0,w641,h641/image-240x240.jpg">
-            <img loading="lazy" data-fallback alt="" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/c4e656bf-ef09-4c9c-856e-c9fa8909adda/l0,t34,w1280,h1213/image-240x227.jpg">
-            <img loading="lazy" data-fallback alt="" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/5c83eb2f-ae9d-47e3-9150-73a8fc60bd67/l200,t0,w1600,h1600/image-240x240.jpg">
-            <img loading="lazy" data-fallback alt="" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/f0a46070-63f0-44d8-8405-17a28ee5c24b/l532,t0,w1262,h1262/image-240x240.jpg">
-            <img loading="lazy" data-fallback alt="" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/d3ae442d-0cf0-4536-ae88-ca2eb9d1dff0/l382,t0,w1251,h1251/image-240x240.jpg">
-            <img loading="lazy" data-fallback alt="" src="https://www.rotisserie-de-jannah.fr/wp-content/uploads/go-x/u/863b00e1-6db6-4816-ba32-c6c1c233aec7/l0,t0,w1000,h1000/image-240x240.jpg">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ INFOS ============ -->
-    <section class="section theme-light" id="infos" aria-labelledby="infos-title">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="kicker">Infos pratiques</span>
-            <h2 id="infos-title">Horaires &amp; accès</h2>
-          </div>
-          <span class="open-badge" data-open-status>Ouvert 7j/7</span>
+    <section class="section papier" id="infos" aria-labelledby="titre-infos">
+      <div class="wrap">
+        <div class="titre-section">
+          <h2 id="titre-infos">Horaires et accès</h2>
+          <p><span class="statut" data-open-status>Ouvert 7 jours sur 7</span></p>
         </div>
 
         <div class="infos">
-          <div class="info-card reveal">
-            <h3><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg>Horaires</h3>
-            <table class="hours">
+          <div>
+            <h3>Horaires</h3>
+            <table class="horaires">
               <caption class="sr-only">Horaires d'ouverture, identiques tous les jours</caption>
               <tbody>
                 <tr data-day="1"><th scope="row">Lundi</th><td>11h–14h · 18h–22h</td></tr>
@@ -271,73 +173,57 @@
               </tbody>
             </table>
           </div>
-
-          <div class="info-card reveal">
-            <h3><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>Adresse</h3>
-            <address>
-              La Rôtisserie de Jannah<br>
-              Centre Commercial du Parc<br>
-              Rue d'Artois, 77150 Lésigny
-            </address>
-            <p style="margin-top:12px">Sur place ou à emporter.</p>
-            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=48.738829,2.606704" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#nav"/></svg>
-              Itinéraire
-            </a>
+          <div>
+            <h3>Adresse</h3>
+            <address>Centre Commercial du Parc<br>Rue d'Artois<br>77150 Lésigny</address>
+            <p>Sur place ou à emporter.</p>
+            <a class="lien" href="https://www.google.com/maps/dir/?api=1&amp;destination=48.738829,2.606704" target="_blank" rel="noopener">Itinéraire</a>
           </div>
-
-          <div class="info-card reveal">
-            <h3><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Commander</h3>
-            <p>Appelez-nous pour passer commande, on vous le prépare à emporter.</p>
-            <ul class="contact-list">
-              <li><a href="tel:+33782609391"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>07 82 60 93 91</a></li>
-              <li><a href="mailto:larotisseriedejannah@gmail.com"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"/></svg>larotisseriedejannah@gmail.com</a></li>
+          <div>
+            <h3>Commander</h3>
+            <p>Par téléphone, on vous prépare tout à emporter.</p>
+            <ul class="contacts">
+              <li><a href="tel:+33782609391">07 82 60 93 91</a></li>
+              <li><a href="mailto:larotisseriedejannah@gmail.com">larotisseriedejannah@<wbr>gmail.com</a></li>
             </ul>
-            <div class="socials">
-              <a href="https://www.instagram.com/larotisseriedejannah" target="_blank" rel="noopener" aria-label="Instagram de La Rôtisserie de Jannah"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
-              <a href="https://www.facebook.com/share/1EoVRNadif/" target="_blank" rel="noopener" aria-label="Facebook de La Rôtisserie de Jannah"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#facebook"/></svg></a>
+            <div class="reseaux">
+              <a href="https://www.instagram.com/larotisseriedejannah" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
+              <a href="https://www.facebook.com/share/1EoVRNadif/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#facebook"/></svg></a>
             </div>
           </div>
         </div>
 
-        <!-- Carte interactive : aucun contenu tiers n'est chargé avant le consentement du visiteur -->
-        <div class="map-consent reveal" data-map
+        <div class="plan" data-map
              data-map-src="https://www.openstreetmap.org/export/embed.html?bbox=2.6017%2C48.7368%2C2.6117%2C48.7408&amp;layer=mapnik&amp;marker=48.738829%2C2.606704"
-             data-map-title="Carte : La Rôtisserie de Jannah, Centre Commercial du Parc à Lésigny">
-          <div class="map-placeholder">
-            <svg class="icon map-placeholder-icon" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>
-            <p class="map-placeholder-title">Carte interactive désactivée</p>
-            <p class="map-placeholder-text">Cette carte est fournie par un service tiers (OpenStreetMap). En l'affichant, vous acceptez que ce service reçoive votre adresse IP et puisse déposer des cookies sur votre appareil.</p>
-            <div class="map-placeholder-actions">
-              <button type="button" class="btn btn-primary btn-sm" data-map-accept>J'accepte et j'affiche la carte</button>
-            </div>
+             data-map-title="Plan : La Rôtisserie de Jannah, Centre Commercial du Parc à Lésigny">
+          <div class="plan-message">
+            <strong>Plan désactivé</strong>
+            <p>Le plan est fourni par un service tiers (OpenStreetMap). En l'affichant, vous acceptez que ce service reçoive votre adresse IP et puisse déposer des cookies sur votre appareil.</p>
+            <button type="button" class="btn btn-plein btn-petit" data-map-accept>J'accepte et j'affiche le plan</button>
           </div>
         </div>
-        <p class="map-revoke" data-map-revoke-wrap hidden>
-          <button type="button" class="link-button" data-map-revoke>Retirer mon consentement pour la carte</button>
+        <p class="plan-retrait" data-map-revoke-wrap hidden>
+          <button type="button" class="bouton-texte" data-map-revoke>Retirer mon consentement pour le plan</button>
         </p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong style="color:var(--color-fg)">La Rôtisserie de Jannah</strong> · Centre Commercial du Parc, 77150 Lésigny<br>
-        © <span data-year>2026</span> Tous droits réservés.
-      </div>
-      <div class="socials">
+  <footer class="pied">
+    <div class="wrap">
+      <div><strong>La Rôtisserie de Jannah</strong>, Centre Commercial du Parc, 77150 Lésigny<br>© <span data-year>2026</span>. Tous droits réservés.</div>
+      <div class="reseaux">
         <a href="https://www.instagram.com/larotisseriedejannah" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
         <a href="https://www.facebook.com/share/1EoVRNadif/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#facebook"/></svg></a>
       </div>
     </div>
   </footer>
 
-  <a class="fab-carte" href="tel:+33782609391">
+  <a class="appel-mobile" href="tel:+33782609391">
     <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
     Appeler
   </a>
 
-  <script src="assets/main.js?v=5" defer></script>
+  <script src="assets/main.js?v=7" defer></script>
 </body>
 </html>
