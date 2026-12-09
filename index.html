@@ -18,7 +18,7 @@
   <link rel="preload" href="assets/fonts/playfair-display-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/karla-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css">
-  <link rel="stylesheet" href="assets/styles.css?v=11">
+  <link rel="stylesheet" href="assets/styles.css?v=12">
 
   <script type="application/ld+json">
   {
@@ -151,47 +151,19 @@
       </div>
     </section>
 
-    <section class="section papier" id="infos" aria-labelledby="titre-infos">
-      <div class="wrap venir">
-        <div class="venir-horaires">
-          <h2 id="titre-infos">Horaires</h2>
-          <p class="venir-jours"><strong>Tous les jours</strong>, du lundi au dimanche, midi et soir.</p>
-          <p class="statut" data-open-status>Ouvert 7 jours sur 7</p>
-        </div>
-        <dl class="services">
-          <div><dt>Midi</dt><dd>11h – 14h</dd></div>
-          <div><dt>Soir</dt><dd>18h – 22h</dd></div>
-        </dl>
+    <section class="section papier horaires" id="infos" aria-labelledby="titre-infos">
+      <div class="wrap horaires-carte">
+        <h2 id="titre-infos">Horaires</h2>
+        <p class="horaires-jours">Ouvert tous les jours, du lundi au dimanche</p>
+        <div class="ligne-prix"><h3>Midi</h3><span class="prix">11h – 14h</span></div>
+        <div class="ligne-prix"><h3>Soir</h3><span class="prix">18h – 22h</span></div>
+        <p class="statut" data-open-status>Ouvert 7 jours sur 7</p>
       </div>
     </section>
 
-    <section class="section papier" id="acces" aria-labelledby="titre-acces">
-      <div class="wrap">
-        <div class="titre-section">
-          <h2 id="titre-acces">Nous trouver</h2>
-          <p>Sur place ou à emporter.</p>
-        </div>
-        <div class="grille trouver">
-          <div class="trouver-infos">
-            <div>
-              <h3>Adresse</h3>
-              <address>Centre Commercial du Parc<br>Rue d'Artois, 77150 Lésigny</address>
-              <a class="lien" href="https://www.google.com/maps/dir/?api=1&amp;destination=48.738829,2.606704" target="_blank" rel="noopener">Itinéraire</a>
-            </div>
-            <div>
-              <h3>Commander</h3>
-              <p>Appelez-nous, on vous prépare tout à emporter.</p>
-              <a class="numero" href="tel:+33782609391">07 82 60 93 91</a>
-              <div class="contact-ligne">
-                <a href="mailto:larotisseriedejannah@gmail.com">larotisseriedejannah@<wbr>gmail.com</a>
-                <span class="reseaux">
-                  <a href="https://www.instagram.com/larotisseriedejannah" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
-                  <a href="https://www.facebook.com/share/1EoVRNadif/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#facebook"/></svg></a>
-                </span>
-              </div>
-            </div>
-          </div>
-          <div class="plan" data-map
+    <section class="acces" id="acces" aria-labelledby="titre-acces">
+      <div class="acces-plan">
+        <div class="plan" data-map
                data-map-src="https://www.openstreetmap.org/export/embed.html?bbox=2.6017%2C48.7368%2C2.6117%2C48.7408&amp;layer=mapnik&amp;marker=48.738829%2C2.606704"
                data-map-title="Plan : La Rôtisserie de Jannah, Centre Commercial du Parc à Lésigny">
             <div class="plan-message">
@@ -201,9 +173,36 @@
             </div>
           </div>
         </div>
-        <p class="plan-retrait" data-map-revoke-wrap hidden>
-          <button type="button" class="bouton-texte" data-map-revoke>Retirer mon consentement pour le plan</button>
-        </p>
+      </div>
+      <div class="wrap acces-fiche-wrap">
+        <div class="acces-fiche">
+          <h2 id="titre-acces">Nous trouver</h2>
+          <dl>
+            <div>
+              <dt>Adresse</dt>
+              <dd><address>Centre Commercial du Parc<br>Rue d'Artois, 77150 Lésigny</address>
+                <a class="lien" href="https://www.google.com/maps/dir/?api=1&amp;destination=48.738829,2.606704" target="_blank" rel="noopener">Itinéraire</a></dd>
+            </div>
+            <div>
+              <dt>Commander</dt>
+              <dd><a class="numero" href="tel:+33782609391">07 82 60 93 91</a>
+                <span class="acces-note">Sur place ou à emporter, on vous prépare tout.</span></dd>
+            </div>
+            <div>
+              <dt>Écrire</dt>
+              <dd class="contact-ligne">
+                <a href="mailto:larotisseriedejannah@gmail.com">larotisseriedejannah@<wbr>gmail.com</a>
+                <span class="reseaux">
+                  <a href="https://www.instagram.com/larotisseriedejannah" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
+                  <a href="https://www.facebook.com/share/1EoVRNadif/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#facebook"/></svg></a>
+                </span>
+              </dd>
+            </div>
+          </dl>
+          <p class="plan-retrait" data-map-revoke-wrap hidden>
+            <button type="button" class="bouton-texte" data-map-revoke>Retirer mon consentement pour le plan</button>
+          </p>
+        </div>
       </div>
     </section>
   </main>

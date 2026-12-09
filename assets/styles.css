@@ -60,7 +60,9 @@ p { margin: 0 0 1em; }
 .lien:hover { text-decoration-thickness: 2px; }
 
 /* ---------- En-tête ---------- */
-.entete { background: var(--charbon); color: var(--clair); border-bottom: 1px solid var(--filet-sombre); position: relative; z-index: 20; }
+.entete { background: var(--charbon); color: var(--clair); border-bottom: 1px solid var(--filet-sombre); position: sticky; top: 0; z-index: 20; transition: background-color .25s, border-color .25s; }
+.entete.is-scrolled { background: rgba(21, 18, 16, .62); border-bottom-color: rgba(255, 255, 255, .08); -webkit-backdrop-filter: blur(12px) saturate(140%); backdrop-filter: blur(12px) saturate(140%); }
+@media (max-width: 860px) { .entete.is-scrolled .nav.is-open { background: rgba(21, 18, 16, .96); } }
 .entete .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; }
 .marque { display: flex; align-items: center; gap: 12px; text-decoration: none; min-height: 44px; }
 .marque img { width: 48px; height: 44px; object-fit: contain; background: #000; border-radius: var(--r); }
@@ -159,23 +161,6 @@ p { margin: 0 0 1em; }
 }
 
 /* ---------- Horaires et adresse ---------- */
-.venir { display: grid; grid-template-columns: 5fr 7fr; gap: 72px; align-items: start; }
-.venir h2 { font-size: clamp(2rem, 4vw, 2.8rem); padding-bottom: 14px; margin-bottom: 20px; border-bottom: 2px solid var(--encre); }
-.venir-jours { margin: 0 0 18px; font-size: 1.15rem; color: var(--gris); }
-.venir-jours strong { font-family: var(--titre); font-size: 1.6rem; color: var(--encre); }
-.venir .services { margin: 0; align-self: center; }
-.services { margin: 0 0 24px; }
-.services div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--filet); }
-.services dt { font-family: var(--titre); font-weight: 700; font-size: clamp(1.3rem, 2.4vw, 1.6rem); }
-.services dd { margin: 0; font-family: var(--titre); font-weight: 700; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1; font-variant-numeric: tabular-nums; }
-.venir-adresse address { font-style: normal; font-size: 1.3rem; line-height: 1.45; margin-bottom: 8px; }
-.venir-note { color: var(--gris); }
-.venir > * { min-width: 0; }
-.venir .plan { margin-top: 24px; aspect-ratio: auto; height: 380px; min-height: 0; }
-.venir .plan-message { min-height: 0; }
-.venir .plan iframe { height: 100%; }
-@media (max-width: 900px) { .venir { grid-template-columns: 1fr; gap: 16px; } }
-
 /* ---------- Commander ---------- */
 .commander { background: var(--charbon-2); color: var(--clair); padding: 64px 0; }
 .commander .wrap { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 24px 48px; }
@@ -219,7 +204,7 @@ p { margin: 0 0 1em; }
 .intro-carte p { max-width: 58ch; color: var(--clair-2); margin-bottom: 14px; }
 .intro-carte a { color: var(--clair); font-weight: 700; }
 
-.rubriques { position: sticky; top: 0; z-index: 10; background: var(--papier); border-bottom: 1px solid var(--filet); }
+.rubriques { position: sticky; top: 72px; z-index: 10; background: var(--papier); border-bottom: 1px solid var(--filet); }
 .rubriques ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; overflow-x: auto; scrollbar-width: none; }
 .rubriques ul::-webkit-scrollbar { display: none; }
 .rubriques a { display: inline-flex; align-items: center; min-height: 52px; padding: 0 12px; white-space: nowrap; text-decoration: none; font-weight: 700; color: var(--gris); border-bottom: 3px solid transparent; }
@@ -247,23 +232,39 @@ p { margin: 0 0 1em; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
 
-/* ---------- Nous trouver ---------- */
-.grille { display: grid; border: 1px solid var(--filet); border-radius: var(--r); overflow: hidden; }
-.trouver { grid-template-columns: 1fr 1fr; }
-.trouver > * { min-width: 0; }
-.trouver-infos { display: grid; grid-template-rows: 1fr 1fr; border-right: 1px solid var(--filet); }
-.trouver-infos > div { padding: 32px; }
-.trouver-infos > div + div { border-top: 1px solid var(--filet); }
-.trouver h3 { font-size: 1.5rem; margin-bottom: 12px; }
-.trouver address { font-style: normal; font-size: 1.15rem; line-height: 1.5; margin-bottom: 10px; }
-.trouver-infos p { color: var(--gris); margin-bottom: 10px; }
-.trouver .numero { display: inline-block; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.1; color: var(--flamme-texte); margin-bottom: 12px; }
-.contact-ligne { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+/* ---------- Horaires : fiche centrée façon carte imprimée ---------- */
+.horaires { border-top: 1px solid var(--filet); }
+.horaires-carte { max-width: 560px; text-align: center; }
+.horaires-carte h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 8px; }
+.horaires-jours { color: var(--gris); margin-bottom: 28px; }
+.horaires-carte .ligne-prix { padding: 10px 0; text-align: left; }
+.horaires-carte .ligne-prix h3 { font-size: clamp(1.4rem, 3vw, 1.8rem); }
+.horaires-carte .prix { font-family: var(--titre); font-size: clamp(1.4rem, 3vw, 1.8rem); color: var(--encre); }
+.horaires-carte .statut { margin: 24px 0 0; }
+
+/* ---------- Nous trouver : plan pleine largeur + fiche posée dessus ---------- */
+.acces { position: relative; background: var(--papier); }
+.acces-plan .plan { margin: 0; height: 560px; min-height: 0; aspect-ratio: auto; border-radius: 0; }
+.acces-plan .plan-message { justify-content: center; align-items: flex-end; padding-right: max(24px, calc((100vw - var(--largeur)) / 2)); }
+.acces-plan .plan-message > * { max-width: 380px; }
+.acces-fiche-wrap { position: absolute; inset: 0; display: flex; align-items: center; pointer-events: none; }
+.acces-fiche { pointer-events: auto; width: min(100%, 420px); background: var(--papier); color: var(--encre); padding: 32px; border-radius: var(--r); box-shadow: 0 1px 0 var(--filet), 0 12px 32px rgba(21, 18, 16, .14); }
+.acces-fiche h2 { font-size: 2rem; margin-bottom: 20px; }
+.acces-fiche dl { margin: 0; }
+.acces-fiche dl > div { padding: 14px 0; border-top: 1px solid var(--filet); }
+.acces-fiche dt { font-size: .92rem; color: var(--gris); margin-bottom: 4px; }
+.acces-fiche dd { margin: 0; }
+.acces-fiche address { font-style: normal; font-size: 1.1rem; line-height: 1.45; margin-bottom: 4px; }
+.acces-fiche .numero { display: block; font-size: 2rem; line-height: 1.15; color: var(--flamme-texte); }
+.acces-note { color: var(--gris); font-size: .95rem; }
+.contact-ligne { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
 .contact-ligne > a { font-weight: 700; text-underline-offset: 4px; overflow-wrap: anywhere; }
-.trouver .reseaux a { display: grid; place-items: center; color: var(--encre); }
-.trouver .plan { margin: 0; height: auto; min-height: 380px; aspect-ratio: auto; border-radius: 0; }
+.acces-fiche .reseaux a { display: grid; place-items: center; color: var(--encre); }
+.acces-fiche .plan-retrait { text-align: left; margin: 8px 0 0; }
 @media (max-width: 860px) {
-  .trouver { grid-template-columns: 1fr; }
-  .trouver-infos { grid-template-rows: auto; border-right: 0; border-bottom: 1px solid var(--filet); }
-  .trouver-infos > div { padding: 24px 20px; }
+  .acces { display: flex; flex-direction: column; }
+  .acces-plan .plan { height: 340px; }
+  .acces-plan .plan-message { align-items: center; padding: 24px 20px; }
+  .acces-fiche-wrap { position: static; display: block; padding: 0 0 56px; pointer-events: auto; }
+  .acces-fiche { width: 100%; margin-top: -40px; position: relative; padding: 24px 20px; }
 }
