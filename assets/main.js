@@ -1,5 +1,6 @@
 (function () {
   "use strict";
+  document.documentElement.classList.add("js");
 
   /* ---- Header: état au scroll ---- */
   var header = document.querySelector(".entete");
@@ -84,6 +85,21 @@
     });
   } else {
     reveals.forEach(function (el) { el.classList.add("is-visible"); });
+  }
+
+  /* ---- Photo Chez Jannah : léger parallaxe ---- */
+  var px = document.querySelector("[data-parallax]");
+  if (px && !reduce) {
+    var pxImg = px.querySelector("img"), ticking = false;
+    var movePx = function () {
+      ticking = false;
+      var r = px.getBoundingClientRect(), vh = window.innerHeight;
+      if (r.bottom < 0 || r.top > vh) return;
+      var p = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2);
+      pxImg.style.setProperty("--px", (p * -5).toFixed(2) + "%");
+    };
+    window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(movePx); } }, { passive: true });
+    movePx();
   }
 
   /* ---- Bouton flottant : masqué quand la cible est visible ---- */
