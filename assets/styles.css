@@ -161,10 +161,11 @@ p { margin: 0 0 1em; }
 /* ---------- Horaires et adresse ---------- */
 .venir { display: grid; grid-template-columns: 5fr 7fr; gap: 72px; align-items: start; }
 .venir h2 { font-size: clamp(2rem, 4vw, 2.8rem); padding-bottom: 14px; margin-bottom: 20px; border-bottom: 2px solid var(--encre); }
-.venir-jours { color: var(--gris); margin-bottom: 8px; }
+.venir-jours { margin: 0 0 12px; padding: 18px 20px; background: var(--charbon); color: var(--clair); border-radius: var(--r); font-size: 1.05rem; }
+.venir-jours strong { display: block; font-family: var(--titre); font-size: clamp(1.9rem, 3.6vw, 2.5rem); line-height: 1.1; color: #f08a4b; margin-bottom: 4px; }
 .services { margin: 0 0 24px; }
 .services div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--filet); }
-.services dt { font-weight: 700; font-size: 1.05rem; }
+.services dt { font-family: var(--titre); font-weight: 700; font-size: clamp(1.3rem, 2.4vw, 1.6rem); }
 .services dd { margin: 0; font-family: var(--titre); font-weight: 700; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1; font-variant-numeric: tabular-nums; }
 .venir-adresse address { font-style: normal; font-size: 1.3rem; line-height: 1.45; margin-bottom: 8px; }
 .venir-note { color: var(--gris); }
