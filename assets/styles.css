@@ -281,3 +281,13 @@ p { margin: 0 0 1em; }
   .js .reveal { opacity: 1; transform: none; }
   .formule:hover img { transform: none; }
 }
+
+/* ---------- Lieu dans le titre ---------- */
+.h1-lieu { display: block; margin-top: 12px; font-family: var(--texte); font-size: clamp(1rem, 1.6vw, 1.15rem); font-weight: 700; color: var(--clair-2); letter-spacing: 0; }
+
+/* ---------- Questions fréquentes ---------- */
+.faq { display: grid; grid-template-columns: 1fr 1fr; gap: 0 56px; margin: 0; }
+.faq > div { padding: 20px 0; border-bottom: 1px solid var(--filet); }
+.faq dt { font-family: var(--titre); font-weight: 700; font-size: 1.2rem; margin-bottom: 6px; }
+.faq dd { margin: 0; color: var(--gris); }
+@media (max-width: 760px) { .faq { grid-template-columns: 1fr; } }
