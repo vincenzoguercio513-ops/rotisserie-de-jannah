@@ -1,40 +1,65 @@
-# DESIGN.md — La Rôtisserie de Jannah
+# DESIGN.md : La Rôtisserie de Jannah
 
-## Idée
-Une rôtisserie de quartier : le site se lit comme la carte imprimée posée sur le comptoir.
-Les prix sont le contenu principal. Des listes avec points de conduite (« Poulet entier ....... 10 € »),
-de vraies photos des plats, des filets fins. Pas de cartes flottantes, pas d'ombres, pas d'effets.
+Contrat de design commun aux deux pages (`index.html`, `carte.html`). Toute nouvelle page reprend ces jetons à l'identique.
 
-## Couleurs (rôles)
-| Nom | Valeur | Rôle |
+## D'où vient la direction
+
+L'identité vient du logo et des mots du restaurant :
+- **Logo :** un coq à la crête rouge, posé dans une flamme rouge, orange et jaune, avec un drapeau tricolore, et un cœur à la place du « O ».
+- **Mots du restaurant :** « Viande fraîche », « Cuisine faite maison », « Ambiance conviviale », viandes « rôties lentement au feu de nos rôtissoires ».
+
+Le site est donc une **rôtisserie de quartier, chaleureuse et familiale** :
+- un fond crème lumineux ;
+- la flamme pour l'énergie ;
+- le bleu France comme couleur sombre, à la place du noir ;
+- le doré de la peau du poulet pour les prix.
+
+## Couleurs
+
+| Nom | Hex | Rôle |
 |---|---|---|
-| Charbon | `#151210` | fond de l'en-tête, du bandeau d'accueil, de la section « Chez Jannah » et du pied de page |
-| Papier | `#f4f1ec` | fond de toutes les sections de contenu (formules, carte, infos) |
-| Encre | `#1c1814` | texte sur papier |
-| Gris | `#665d55` | texte secondaire sur papier (AA) |
-| Filet | `#d9d1c5` | traits et séparateurs sur papier |
-| Flamme | `#e2601a` | boutons principaux uniquement ; `#b5440a` pour les prix et liens sur papier |
-
-Le jaune et le bleu-blanc-rouge restent dans le logo, pas dans l'interface.
+| Crème | `#fff7ea` | Fond principal |
+| Crème 2 | `#fbecd3` | Fonds secondaires, pastilles |
+| Blanc | `#ffffff` | Cartes, sections alternées |
+| Bleu France | `#13285e` | Sections sombres, fiche d'accès, pied de page, bandeau |
+| Rouge crête | `#d62828` | Début du dégradé du titre, liseré tricolore |
+| Flamme (bouton) | `#c2410c` | Boutons d'action (texte blanc, 5,2:1) |
+| Flamme vive | `#f26b1d` | Icônes, dégradés décoratifs (jamais sous du texte) |
+| Doré | `#fcbf49` | Étiquettes de prix, citation, accents sur le bleu |
+| Encre | `#1f1a15` | Texte |
+| Gris | `#5e554b` | Texte secondaire |
+| Filet | `#ecdcc1` | Contours fins |
 
 ## Typographie
-- Titres : Playfair Display 700 (600 en italique pour la seule ligne d'accroche).
-- Texte : Karla 400/700, 17 px, interligne 1.6.
-- Prix : Karla 700, chiffres tabulaires.
-- Pas de sur-titres en capitales.
 
-## Mise en page
-- En-tête sombre, non collant. Sur mobile, un seul bouton flottant « Appeler ».
-- Sections : papier ↔ charbon en alternance, pas plus de deux tons.
-- Rayon : 3 px partout (photos, boutons, champs). Aucune ombre décorative.
-- Listes de plats : photo carrée + nom, points de conduite, prix ; description en dessous.
+Les deux polices sont hébergées sur le site, sans aucune requête vers Google.
+- **Bricolage Grotesque, 700–800 :** titres, prix, chiffres. Une police grotesque chaleureuse au caractère « fait main ».
+- **Karla, 400–700 :** texte courant et boutons.
 
-## Horaires et commande
-- Les horaires étant identiques tous les jours, ils s'affichent en deux créneaux (Midi / Soir), pas en tableau de 7 lignes.
-- L'adresse est à côté du plan ; la commande a son propre bandeau avec le numéro en très grand.
+## Formes
+
+- Rayons : 18 px pour les cartes, 12 px pour les petits blocs, 28 px pour les grands blocs, boutons en pilule.
+- Ombre chaude et douce (`--ombre`), seulement sur les cartes.
+- Signature : **le liseré tricolore** (5 px) en haut de page et au-dessus du pied de page, **l'étiquette de prix dorée** et le **cercle de flamme** autour de la photo de l'accueil.
+
+## Structure de l'accueil
+
+1. En-tête collant, qui devient translucide au défilement.
+2. Accueil : texte à gauche, photo ronde à droite dans un anneau de flamme, avec un texte qui tourne autour et deux étiquettes (10 €, 7j/7).
+3. Bandeau bleu défilant avec les engagements.
+4. « Nos poulets rôtis » : cuisse, demi, entier.
+5. « Nos formules » : 3 + 2 cartes.
+6. « Chez Jannah » : section bleue, photo avec effet de profondeur, citation dorée, les 3 valeurs.
+7. Questions fréquentes en accordéon.
+8. « Venir chez Jannah » : fiche bleue (horaires, adresse, téléphone) à côté du plan, qui ne s'affiche qu'après consentement.
+9. Pied de page bleu.
 
 ## Mouvement
-Aucune animation d'apparition. Seuls les états de survol / focus changent (couleur, soulignement).
 
-## Signature
-La ligne de prix à points de conduite, reprise partout où un prix apparaît.
+- Apparition en fondu au défilement.
+- Zoom lent des photos au survol.
+- Anneau qui tourne en 40 s.
+- Bandeau qui défile en 38 s.
+- Point « ouvert » qui pulse.
+
+Tout le mouvement est coupé quand l'appareil demande moins d'animations (`prefers-reduced-motion`).
