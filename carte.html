@@ -7,7 +7,7 @@
   <meta name="description" content="La carte de La Rôtisserie de Jannah à Lésigny : poulet rôti entier 10 €, formules dès 7,90 €, saucisses, frites, sauces et desserts maison.">
   <!-- Maquette de refonte : retirer cette ligne lors de la mise en ligne officielle -->
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#151210">
+  <meta name="theme-color" content="#fff7ea">
   <link rel="canonical" href="https://www.rotisserie-de-jannah.fr/carte.html">
   <meta property="og:site_name" content="La Rôtisserie de Jannah">
   <meta property="og:locale" content="fr_FR">
@@ -18,10 +18,10 @@
   <meta property="og:image" content="https://www.rotisserie-de-jannah.fr/assets/img/cd8d0061-768x768.jpg">
   <link rel="icon" href="assets/img/b29b2cc9-375x346.png">
 
-  <link rel="preload" href="assets/fonts/playfair-display-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/karla-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css">
-  <link rel="stylesheet" href="assets/styles.css?v=15">
+  <link rel="stylesheet" href="assets/styles.css?v=16">
 
   <script type="application/ld+json">
 {
@@ -284,31 +284,34 @@
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="tricolore" aria-hidden="true"></div>
 
   <header class="entete">
     <div class="wrap">
       <a class="marque" href="index.html">
-        <img src="assets/img/b29b2cc9-375x346.webp" alt="" width="48" height="44">
-        <span>La Rôtisserie de Jannah</span>
+        <img src="assets/img/b29b2cc9-375x346.webp" alt="" width="52" height="48">
+        <span>La Rôtisserie<br>de Jannah</span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg>Menu</button>
       <nav class="nav" id="site-nav" aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
         <a href="carte.html" aria-current="page">La carte</a>
         <a href="index.html#formules">Formules</a>
-        <a href="index.html#infos">Horaires</a>
-        <a href="index.html#acces">Accès</a>
-        <a class="btn btn-plein btn-petit" href="tel:+33782609391">Appeler</a>
+        <a href="index.html#infos">Horaires et accès</a>
+        <a class="btn btn-flamme btn-petit" href="tel:+33782609391"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>Commander</a>
       </nav>
     </div>
   </header>
 
-  <main id="contenu" class="papier">
+  <main id="contenu">
     <section class="intro-carte" aria-labelledby="titre-carte">
       <div class="wrap">
         <h1 id="titre-carte">La carte</h1>
-        <p>Poulets rôtis à la broche ; accompagnements, sauces et desserts faits maison. Sur place ou à emporter, commande au <a href="tel:+33782609391">07 82 60 93 91</a>.</p>
+        <p>Poulets rôtis à la broche ; accompagnements, sauces et desserts faits maison. Sur place ou à emporter, tous les jours midi et soir.</p>
+        <div class="accueil-actions">
+        <a class="btn btn-flamme" href="tel:+33782609391"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>Commander au 07 82 60 93 91</a>
         <span class="statut" data-open-status role="status">11h–14h et 18h–22h, 7 jours sur 7</span>
+        </div>
       </div>
     </section>
 
@@ -328,26 +331,26 @@
 
     <section class="rubrique" id="poulets" aria-labelledby="h-poulets">
       <div class="wrap">
-        <div class="titre-section"><h2 id="h-poulets">Poulets rôtis</h2><p>Rôtis à la broche, marinade douce ou piquante</p></div>
+        <div class="rubrique-titre"><h2 id="h-poulets">Poulets rôtis</h2><p>Rôtis à la broche, marinade douce ou piquante</p></div>
         <ul class="plats">
           <li class="plat">
             <img loading="lazy" src="assets/img/cd8d0061-240x240.webp" alt="Poulet entier rôti" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Poulet entier</h3><span class="prix">10 €</span></div>
+              <div class="plat-haut"><h3>Poulet entier</h3><span class="prix">10 €</span></div>
               <p>Rôti lentement, la peau dorée. À partager à 2 ou 3.</p>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/8fa9f415-240x240.webp" alt="Demi-poulet rôti" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>½ Poulet</h3><span class="prix">5,50 €</span></div>
+              <div class="plat-haut"><h3>½ Poulet</h3><span class="prix">5,50 €</span></div>
               <p>Une cuisse et un blanc.</p>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/08b6ccec-240x240.webp" alt="Cuisse de poulet rôtie" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Cuisse de poulet</h3><span class="prix">3,50 €</span></div>
+              <div class="plat-haut"><h3>Cuisse de poulet</h3><span class="prix">3,50 €</span></div>
               <p>La pièce la plus fondante, pour un déjeuner rapide.</p>
             </div>
           </li>
@@ -356,40 +359,40 @@
     </section>
     <section class="rubrique" id="formules" aria-labelledby="h-formules">
       <div class="wrap">
-        <div class="titre-section"><h2 id="h-formules">Formules</h2><p>Plat, accompagnement et boisson</p></div>
+        <div class="rubrique-titre"><h2 id="h-formules">Formules</h2><p>Plat, accompagnement et boisson</p></div>
         <ul class="plats">
           <li class="plat">
             <img loading="lazy" src="assets/img/08b6ccec-240x240.webp" alt="Cuisse de poulet avec frites" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Formule Cuisse</h3><span class="prix">7,90 €</span></div>
+              <div class="plat-haut"><h3>Formule Cuisse</h3><span class="prix">7,90 €</span></div>
               <p>1 cuisse de poulet, 1 accompagnement, 1 boisson.</p>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/8fa9f415-240x240.webp" alt="Demi-poulet et accompagnement" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Formule ½ Poulet</h3><span class="prix">9,90 €</span></div>
+              <div class="plat-haut"><h3>Formule ½ Poulet</h3><span class="prix">9,90 €</span></div>
               <p>½ poulet, 1 accompagnement, 1 boisson.</p>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/cd8d0061-240x240.webp" alt="Poulet entier et accompagnements" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Formule Poulet</h3><span class="prix">18,90 €</span></div>
+              <div class="plat-haut"><h3>Formule Poulet</h3><span class="prix">18,90 €</span></div>
               <p>1 poulet entier, 2 accompagnements, 2 boissons.</p>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/28fe0e8a-240x240.webp" alt="Deux poulets entiers avec accompagnements" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Formule Famille</h3><span class="prix">38,90 €</span></div>
+              <div class="plat-haut"><h3>Formule Famille</h3><span class="prix">38,90 €</span></div>
               <p>2 poulets entiers, 4 accompagnements, 4 boissons.</p>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/ea591a94-240x240.webp" alt="Nuggets, frites et Capri-Sun" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Formule Enfant</h3><span class="prix">5 €</span></div>
+              <div class="plat-haut"><h3>Formule Enfant</h3><span class="prix">5 €</span></div>
               <p>4 nuggets et frites maison, 1 Capri-Sun ou 1 compote.</p>
             </div>
           </li>
@@ -398,24 +401,24 @@
     </section>
     <section class="rubrique" id="saucisses" aria-labelledby="h-saucisses">
       <div class="wrap">
-        <div class="titre-section"><h2 id="h-saucisses">Saucisses</h2><p>Grillées à la rôtissoire</p></div>
+        <div class="rubrique-titre"><h2 id="h-saucisses">Saucisses</h2><p>Grillées à la rôtissoire</p></div>
         <ul class="plats">
           <li class="plat">
             <img loading="lazy" src="assets/img/c4e656bf-240x227.webp" alt="Saucisses de poulet" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Saucisse de poulet</h3><span class="prix">2,50 €</span></div>
+              <div class="plat-haut"><h3>Saucisse de poulet</h3><span class="prix">2,50 €</span></div>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/176cbbb8-240x227.webp" alt="Saucisses au fromage" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Saucisse au fromage</h3><span class="prix">2,50 €</span></div>
+              <div class="plat-haut"><h3>Saucisse au fromage</h3><span class="prix">2,50 €</span></div>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/9d029800-240x227.webp" alt="Chipolatas" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Chipolata</h3><span class="prix">2,50 €</span></div>
+              <div class="plat-haut"><h3>Chipolata</h3><span class="prix">2,50 €</span></div>
             </div>
           </li>
         </ul>
@@ -423,25 +426,25 @@
     </section>
     <section class="rubrique" id="accompagnements" aria-labelledby="h-accompagnements">
       <div class="wrap">
-        <div class="titre-section"><h2 id="h-accompagnements">Accompagnements</h2><p>Faits maison</p></div>
+        <div class="rubrique-titre"><h2 id="h-accompagnements">Accompagnements</h2><p>Faits maison</p></div>
         <ul class="plats">
           <li class="plat">
             <img loading="lazy" src="assets/img/c86294dd-240x240.webp" alt="Frites maison" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Frites maison</h3><span class="prix">3,50 €</span></div>
+              <div class="plat-haut"><h3>Frites maison</h3><span class="prix">3,50 €</span></div>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/5c83eb2f-240x240.webp" alt="Pâtes aux champignons" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Pâtes maison</h3><span class="prix">3,50 €</span></div>
+              <div class="plat-haut"><h3>Pâtes maison</h3><span class="prix">3,50 €</span></div>
               <p>Champignons et crème fraîche.</p>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/863b00e1-240x240.webp" alt="Riz aux petits pois et carottes" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Riz maison</h3><span class="prix">4,50 €</span></div>
+              <div class="plat-haut"><h3>Riz maison</h3><span class="prix">4,50 €</span></div>
               <p>Petits pois et carottes.</p>
             </div>
           </li>
@@ -450,25 +453,25 @@
     </section>
     <section class="rubrique" id="sauces" aria-labelledby="h-sauces">
       <div class="wrap">
-        <div class="titre-section"><h2 id="h-sauces">Sauces et suppléments</h2><p></p></div>
+        <div class="rubrique-titre"><h2 id="h-sauces">Sauces et suppléments</h2><p></p></div>
         <ul class="plats">
           <li class="plat">
             <img loading="lazy" src="assets/img/0f4dfd4b.webp" alt="Sauce verte" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Sauce verte maison</h3><span class="prix">1 €</span></div>
+              <div class="plat-haut"><h3>Sauce verte maison</h3><span class="prix">1 €</span></div>
               <p>Persillade à l'ail.</p>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/28496b23-240x240.webp" alt="Sauce chien" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Sauce chien</h3><span class="prix">1 €</span></div>
+              <div class="plat-haut"><h3>Sauce chien</h3><span class="prix">1 €</span></div>
               <p>Oignon, herbes, piment et citron vert, à l'antillaise.</p>
             </div>
           </li>
           <li class="plat sans-photo">
             <div>
-              <div class="ligne-prix"><h3>Supplément marinade</h3><span class="prix">1 €</span></div>
+              <div class="plat-haut"><h3>Supplément marinade</h3><span class="prix">1 €</span></div>
               <p>Piquante ou douce.</p>
             </div>
           </li>
@@ -477,24 +480,24 @@
     </section>
     <section class="rubrique" id="desserts" aria-labelledby="h-desserts">
       <div class="wrap">
-        <div class="titre-section"><h2 id="h-desserts">Desserts maison</h2><p></p></div>
+        <div class="rubrique-titre"><h2 id="h-desserts">Desserts maison</h2><p></p></div>
         <ul class="plats">
           <li class="plat">
             <img loading="lazy" src="assets/img/f0a46070-240x240.webp" alt="Mousse au chocolat" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Mousse au chocolat</h3><span class="prix">3,50 €</span></div>
+              <div class="plat-haut"><h3>Mousse au chocolat</h3><span class="prix">3,50 €</span></div>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/d3ae442d-240x240.webp" alt="Tiramisu" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Tiramisu</h3><span class="prix">3,50 €</span></div>
+              <div class="plat-haut"><h3>Tiramisu</h3><span class="prix">3,50 €</span></div>
             </div>
           </li>
           <li class="plat">
             <img loading="lazy" src="assets/img/4c82a6aa-240x240.webp" alt="Panna cotta au coulis de fruits rouges" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Panna cotta</h3><span class="prix">3,50 €</span></div>
+              <div class="plat-haut"><h3>Panna cotta</h3><span class="prix">3,50 €</span></div>
               <p>Coulis de fruits rouges.</p>
             </div>
           </li>
@@ -503,12 +506,12 @@
     </section>
     <section class="rubrique" id="boissons" aria-labelledby="h-boissons">
       <div class="wrap">
-        <div class="titre-section"><h2 id="h-boissons">Boissons</h2><p></p></div>
+        <div class="rubrique-titre"><h2 id="h-boissons">Boissons</h2><p></p></div>
         <ul class="plats">
           <li class="plat">
             <img loading="lazy" src="assets/img/521ae4d7-240x240.webp" alt="Canettes de soda" width="120" height="120">
             <div>
-              <div class="ligne-prix"><h3>Soda</h3><span class="prix">1,50 €</span></div>
+              <div class="plat-haut"><h3>Soda</h3><span class="prix">1,50 €</span></div>
               <p>Canette, selon disponibilité.</p>
             </div>
           </li>
@@ -522,12 +525,19 @@
   </main>
 
   <footer class="pied">
+    <div class="tricolore" aria-hidden="true"></div>
     <div class="wrap">
-      <div><strong>La Rôtisserie de Jannah</strong>, Centre Commercial du Parc, 77150 Lésigny<br>© <span data-year>2026</span>. Tous droits réservés.</div>
-      <div class="reseaux">
-        <a href="https://www.instagram.com/larotisseriedejannah" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
-        <a href="https://www.facebook.com/share/1EoVRNadif/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#facebook"/></svg></a>
+      <img src="assets/img/b29b2cc9-375x346.webp" alt="" width="84" height="78" loading="lazy">
+      <div>
+        <strong>La Rôtisserie de Jannah</strong>
+        Centre Commercial du Parc, rue d'Artois, 77150 Lésigny · <a href="tel:+33782609391">07 82 60 93 91</a>
       </div>
+      <nav aria-label="Pied de page">
+        <a href="index.html">Accueil</a>
+        <a href="carte.html">La carte</a>
+        <a href="index.html#infos">Horaires et accès</a>
+      </nav>
+      <p class="pied-bas">© <span data-year>2026</span> La Rôtisserie de Jannah. Tous droits réservés.</p>
     </div>
   </footer>
 
@@ -536,6 +546,6 @@
     Appeler
   </a>
 
-  <script src="assets/main.js?v=8" defer></script>
+  <script src="assets/main.js?v=9" defer></script>
 </body>
 </html>

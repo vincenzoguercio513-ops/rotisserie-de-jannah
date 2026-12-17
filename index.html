@@ -7,7 +7,7 @@
   <meta name="description" content="Poulets rôtis à la broche à Lésigny (77), frites et sauces maison. Sur place ou à emporter, tous les jours 11h-14h et 18h-22h. Commandez au 07 82 60 93 91.">
   <!-- Maquette de refonte : retirer cette ligne lors de la mise en ligne officielle -->
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#151210">
+  <meta name="theme-color" content="#fff7ea">
   <link rel="canonical" href="https://www.rotisserie-de-jannah.fr/">
   <meta property="og:site_name" content="La Rôtisserie de Jannah">
   <meta property="og:locale" content="fr_FR">
@@ -18,10 +18,10 @@
   <meta property="og:image" content="https://www.rotisserie-de-jannah.fr/assets/img/cd8d0061-768x768.jpg">
   <link rel="icon" href="assets/img/b29b2cc9-375x346.png">
 
-  <link rel="preload" href="assets/fonts/playfair-display-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/karla-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css">
-  <link rel="stylesheet" href="assets/styles.css?v=15">
+  <link rel="stylesheet" href="assets/styles.css?v=16">
 
   <script type="application/ld+json">
 {
@@ -95,114 +95,172 @@
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="tricolore" aria-hidden="true"></div>
 
   <header class="entete">
     <div class="wrap">
       <a class="marque" href="index.html">
-        <img src="assets/img/b29b2cc9-375x346.webp" alt="" width="48" height="44">
-        <span>La Rôtisserie de Jannah</span>
+        <img src="assets/img/b29b2cc9-375x346.webp" alt="" width="52" height="48">
+        <span>La Rôtisserie<br>de Jannah</span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#menu"/></svg>Menu</button>
       <nav class="nav" id="site-nav" aria-label="Navigation principale">
         <a href="index.html" aria-current="page">Accueil</a>
         <a href="carte.html">La carte</a>
         <a href="#formules">Formules</a>
-        <a href="#infos">Horaires</a>
-        <a href="#acces">Accès</a>
-        <a class="btn btn-plein btn-petit" href="tel:+33782609391">Appeler</a>
+        <a href="#infos">Horaires et accès</a>
+        <a class="btn btn-flamme btn-petit" href="tel:+33782609391"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>Commander</a>
       </nav>
     </div>
   </header>
 
   <main id="contenu">
     <section class="accueil" aria-labelledby="titre-accueil">
-      <div class="accueil-fond" aria-hidden="true">
-        <img src="assets/img/cd8d0061-768x768.webp" alt="" fetchpriority="high">
-      </div>
       <div class="wrap">
-        <img class="accueil-logo" src="assets/img/b29b2cc9-375x346.webp" alt="Logo de La Rôtisserie de Jannah, un coq aux couleurs de la France" width="150" height="138">
-        <h1 id="titre-accueil">Le poulet rôti <span class="h1-lieu">à Lésigny</span></h1>
-        <p class="accroche">lentement, au feu de nos broches</p>
-        <p class="accueil-texte">Viande fraîche, marinades maison et accompagnements cuisinés chaque jour. Sur place ou à emporter, 7 jours sur 7.</p>
-        <div class="accueil-actions" data-fab-hide>
-          <a class="btn btn-plein" href="carte.html">Découvrir la carte</a>
-          <a class="btn btn-trait" href="tel:+33782609391">07 82 60 93 91</a>
+        <div>
+          <p class="pastille"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#flame"/></svg>Rôti lentement, au feu de nos rôtissoires</p>
+          <h1 id="titre-accueil">Le poulet rôti <span>à Lésigny</span></h1>
+          <p class="accueil-texte">Viande fraîche, marinade douce ou piquante, frites et sauces faites maison. Sur place ou à emporter, tous les jours, midi et soir.</p>
+          <div class="accueil-actions" data-fab-hide>
+            <a class="btn btn-flamme" href="carte.html"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#book"/></svg>Voir la carte</a>
+            <a class="btn btn-contour" href="tel:+33782609391"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>07 82 60 93 91</a>
+          </div>
+          <p class="accueil-infos">
+            <span class="statut" data-open-status role="status">Ouvert 7 jours sur 7</span>
+            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>Centre Commercial du Parc, Lésigny</span>
+          </p>
         </div>
-        <p class="accueil-infos">
-          <span class="statut" data-open-status role="status">11h–14h et 18h–22h</span>
-          <span>Centre Commercial du Parc, Lésigny</span>
-        </p>
+
+        <div class="accueil-visuel">
+          <div class="accueil-photo">
+            <img src="assets/img/cd8d0061-768x768.webp" alt="Poulet entier rôti à la broche, frites et sauces" width="768" height="768" fetchpriority="high">
+          </div>
+          <svg class="anneau" viewBox="0 0 500 500" aria-hidden="true">
+            <defs><path id="cercle" d="M250,250 m-232,0 a232,232 0 1,1 464,0 a232,232 0 1,1 -464,0"/></defs>
+            <text><textPath href="#cercle">VIANDE FRAÎCHE • FAIT MAISON • RÔTI À LA BROCHE • AMBIANCE CONVIVIALE • </textPath></text>
+          </svg>
+          <p class="etiquette etiquette-prix"><span>10 €<small>le poulet entier</small></span></p>
+          <p class="etiquette etiquette-coq"><span>7j/7<small>midi et soir</small></span></p>
+        </div>
       </div>
     </section>
 
-    <section class="section papier" id="formules" aria-labelledby="titre-formules">
+    <div class="bandeau" aria-label="Nos engagements">
+      <div class="bandeau-piste">
+        <ul>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#drumstick"/></svg>Viande fraîche</li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chef"/></svg>Cuisine faite maison</li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#users"/></svg>Ambiance conviviale</li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#flame"/></svg>Rôti lentement</li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Sur place ou à emporter</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#drumstick"/></svg>Viande fraîche</li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chef"/></svg>Cuisine faite maison</li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#users"/></svg>Ambiance conviviale</li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#flame"/></svg>Rôti lentement</li>
+          <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Sur place ou à emporter</li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="section section-blanche" id="poulets" aria-labelledby="titre-poulets">
       <div class="wrap">
-        <div class="titre-section">
-          <h2 id="titre-formules">Formules</h2>
-          <p>Plat, accompagnement et boisson.</p>
+        <div class="entete-section">
+          <p class="surtitre"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#drumstick"/></svg>Au comptoir</p>
+          <h2 id="titre-poulets">Nos poulets rôtis</h2>
+          <p>Marinade douce ou piquante, la peau bien dorée. À la pièce, pour un déjeuner rapide ou pour toute la tablée.</p>
+        </div>
+        <ul class="comptoir">
+          <li class="piece reveal">
+            <div class="piece-photo"><img loading="lazy" src="assets/img/08b6ccec-375x375.webp" alt="Cuisse de poulet rôtie avec frites" width="375" height="375"></div>
+            <div class="piece-corps"><div><h3>La cuisse</h3><p>La plus fondante.</p></div><span class="prix prix-grand">3,50 €</span></div>
+          </li>
+          <li class="piece reveal">
+            <div class="piece-photo"><img loading="lazy" src="assets/img/8fa9f415-375x375.webp" alt="Demi-poulet rôti" width="375" height="375"></div>
+            <div class="piece-corps"><div><h3>Le ½ poulet</h3><p>Une cuisse et un blanc.</p></div><span class="prix prix-grand">5,50 €</span></div>
+          </li>
+          <li class="piece reveal">
+            <div class="piece-photo"><img loading="lazy" src="assets/img/cd8d0061-375x375.webp" alt="Poulet entier rôti à la broche" width="375" height="375"></div>
+            <div class="piece-corps"><div><h3>Le poulet entier</h3><p>À partager à 2 ou 3.</p></div><span class="prix prix-grand">10 €</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="formules" aria-labelledby="titre-formules">
+      <div class="wrap">
+        <div class="entete-section centre">
+          <p class="surtitre"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#bag"/></svg>Le plus simple</p>
+          <h2 id="titre-formules">Nos formules</h2>
+          <p>Le poulet, l'accompagnement maison et la boisson. Seul, en duo ou en famille.</p>
         </div>
         <ul class="formules">
           <li class="formule reveal">
-            <div class="formule-photo"><img loading="lazy" src="assets/img/08b6ccec-375x375.webp" alt="Cuisse de poulet rôtie avec frites" width="375" height="375"></div>
-            <div>
-              <div class="ligne-prix"><h3>Cuisse</h3><span class="prix">7,90 €</span></div>
-              <p>1 cuisse de poulet, 1 accompagnement, 1 boisson</p>
+            <div class="formule-photo"><img loading="lazy" src="assets/img/08b6ccec-375x375.webp" alt="Cuisse de poulet rôtie avec frites" width="375" height="375"><span class="prix">7,90 €</span></div>
+            <div class="formule-corps">
+              <h3>Formule Cuisse</h3>
+              <ul><li>1 cuisse de poulet</li><li>1 accompagnement</li><li>1 boisson</li></ul>
             </div>
           </li>
           <li class="formule reveal">
-            <div class="formule-photo"><img loading="lazy" src="assets/img/8fa9f415-375x375.webp" alt="Demi-poulet rôti et son accompagnement" width="375" height="375"></div>
-            <div>
-              <div class="ligne-prix"><h3>½ Poulet</h3><span class="prix">9,90 €</span></div>
-              <p>½ poulet, 1 accompagnement, 1 boisson</p>
+            <div class="formule-photo"><img loading="lazy" src="assets/img/8fa9f415-375x375.webp" alt="Demi-poulet rôti et son accompagnement" width="375" height="375"><span class="prix">9,90 €</span></div>
+            <div class="formule-corps">
+              <h3>Formule ½ Poulet</h3>
+              <ul><li>½ poulet</li><li>1 accompagnement</li><li>1 boisson</li></ul>
             </div>
           </li>
           <li class="formule reveal">
-            <div class="formule-photo"><img loading="lazy" src="assets/img/cd8d0061-375x375.webp" alt="Poulet entier rôti à la broche" width="375" height="375"></div>
-            <div>
-              <div class="ligne-prix"><h3>Poulet</h3><span class="prix">18,90 €</span></div>
-              <p>1 poulet entier, 2 accompagnements, 2 boissons</p>
+            <div class="formule-photo"><img loading="lazy" src="assets/img/cd8d0061-375x375.webp" alt="Poulet entier rôti à la broche" width="375" height="375"><span class="prix">18,90 €</span></div>
+            <div class="formule-corps">
+              <h3>Formule Poulet</h3>
+              <ul><li>1 poulet entier</li><li>2 accompagnements</li><li>2 boissons</li></ul>
             </div>
           </li>
           <li class="formule reveal">
-            <div class="formule-photo"><img loading="lazy" src="assets/img/28fe0e8a-375x375.webp" alt="Deux poulets entiers avec accompagnements" width="375" height="375"></div>
-            <div>
-              <div class="ligne-prix"><h3>Famille</h3><span class="prix">38,90 €</span></div>
-              <p>2 poulets entiers, 4 accompagnements, 4 boissons</p>
+            <div class="formule-photo"><img loading="lazy" src="assets/img/28fe0e8a-375x375.webp" alt="Deux poulets entiers avec accompagnements" width="375" height="375"><span class="prix">38,90 €</span></div>
+            <div class="formule-corps">
+              <h3>Formule Famille</h3>
+              <ul><li>2 poulets entiers</li><li>4 accompagnements</li><li>4 boissons</li></ul>
             </div>
           </li>
           <li class="formule reveal">
-            <div class="formule-photo"><img loading="lazy" src="assets/img/ea591a94-375x375.webp" alt="Menu enfant : nuggets, frites et Capri-Sun" width="375" height="375"></div>
-            <div>
-              <div class="ligne-prix"><h3>Enfant</h3><span class="prix">5 €</span></div>
-              <p>4 nuggets et frites maison, 1 Capri-Sun ou 1 compote</p>
+            <div class="formule-photo"><img loading="lazy" src="assets/img/ea591a94-375x375.webp" alt="Menu enfant : nuggets, frites et Capri-Sun" width="375" height="375"><span class="prix">5 €</span></div>
+            <div class="formule-corps">
+              <h3>Formule Enfant</h3>
+              <ul><li>4 nuggets et frites maison</li><li>1 Capri-Sun ou 1 compote</li></ul>
             </div>
           </li>
         </ul>
-        <p class="suite">Poulets à la pièce, saucisses, accompagnements, sauces et desserts : <a class="lien" href="carte.html">voir toute la carte</a>.</p>
+        <p class="suite"><a class="btn btn-contour" href="carte.html">Toute la carte : saucisses, sauces, desserts<svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a></p>
       </div>
     </section>
 
-    <section class="section sombre" aria-labelledby="titre-maison">
+    <section class="section section-bleue" aria-labelledby="titre-maison">
       <div class="wrap maison">
-        <div class="maison-photo reveal" data-parallax><img loading="lazy" src="assets/img/28fe0e8a-768x768.webp" alt="Poulets rôtis, frites et sauces maison sur la table" width="768" height="768"></div>
-        <div>
-          <h2 id="titre-maison">Chez Jannah</h2>
-          <p>Notre équipe s'engage à vous servir les meilleurs plats de la rôtisserie. Chaque recette est préparée avec soin, en semaine ou le week-end, pour le déjeuner au bureau, entre amis ou en famille.</p>
+        <div class="maison-visuel reveal">
+          <div class="maison-photo" data-parallax><img loading="lazy" src="assets/img/28fe0e8a-768x768.webp" alt="Poulets rôtis, frites et sauces maison sur la table" width="768" height="768"></div>
+          <p class="maison-citation">« Venez déguster chaque jour les meilleures viandes rôties. »</p>
+        </div>
+        <div class="maison-texte">
+          <p class="surtitre"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#flame"/></svg>Chez Jannah</p>
+          <h2 id="titre-maison">Une rôtisserie de quartier, faite avec le cœur</h2>
+          <p>Chaque viande est sélectionnée avec soin, puis rôtie lentement au feu de nos rôtissoires. En semaine ou le week-end, au bureau, entre amis ou en famille : on vous attend.</p>
           <p>Marinade douce ou piquante, sauce verte à l'ail ou sauce chien : chacun compose son assiette.</p>
-          <dl class="points">
-            <div><dt>Viande fraîche</dt><dd>Des poulets frais, préparés sur place.</dd></div>
-            <div><dt>Rôtie lentement</dt><dd>Toutes nos viandes cuisent doucement au feu de nos rôtissoires.</dd></div>
-            <div><dt>Fait maison</dt><dd>Frites, pâtes, riz, sauces et desserts.</dd></div>
-          </dl>
+          <ul class="valeurs">
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#drumstick"/></svg><div><strong>Viande fraîche</strong><span>Des poulets frais, préparés sur place.</span></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chef"/></svg><div><strong>Cuisine faite maison</strong><span>Frites, pâtes, riz, sauces et desserts.</span></div></li>
+            <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#users"/></svg><div><strong>Ambiance conviviale</strong><span>Sur place ou à emporter, pour toute la famille.</span></div></li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="section papier" id="questions" aria-labelledby="titre-questions">
+    <section class="section" id="questions" aria-labelledby="titre-questions">
       <div class="wrap">
-        <div class="titre-section">
+        <div class="entete-section centre">
+          <p class="surtitre"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#info"/></svg>Bon à savoir</p>
           <h2 id="titre-questions">Questions fréquentes</h2>
-          <p>L'essentiel avant de passer.</p>
         </div>
         <div class="faq">
           <details>
@@ -233,54 +291,45 @@
       </div>
     </section>
 
-    <section class="section papier horaires" id="infos" aria-labelledby="titre-infos">
-      <div class="wrap horaires-carte">
-        <h2 id="titre-infos">Horaires</h2>
-        <p class="horaires-jours">Ouvert tous les jours, du lundi au dimanche</p>
-        <div class="ligne-prix"><h3>Midi</h3><span class="prix">11h – 14h</span></div>
-        <div class="ligne-prix"><h3>Soir</h3><span class="prix">18h – 22h</span></div>
-        <p class="statut" data-open-status>Ouvert 7 jours sur 7</p>
-      </div>
-    </section>
-
-    <section class="acces" id="acces" aria-labelledby="titre-acces">
-      <div class="acces-plan">
+    <section class="section section-blanche" id="infos" aria-labelledby="titre-infos">
+      <div class="wrap venir">
+        <div class="fiche">
+          <h2 id="titre-infos">Venir chez Jannah</h2>
+          <div class="fiche-bloc">
+            <p class="fiche-label"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#clock"/></svg>Tous les jours, du lundi au dimanche</p>
+            <dl class="creneaux">
+              <div><dt>Midi</dt><dd>11h – 14h</dd></div>
+              <div><dt>Soir</dt><dd>18h – 22h</dd></div>
+            </dl>
+            <span class="statut" data-open-status>Ouvert 7 jours sur 7</span>
+          </div>
+          <div class="fiche-bloc" id="acces">
+            <p class="fiche-label"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>Adresse</p>
+            <address>Centre Commercial du Parc<br>Rue d'Artois, 77150 Lésigny</address>
+            <a class="lien" href="https://www.google.com/maps/dir/?api=1&amp;destination=48.738829,2.606704" target="_blank" rel="noopener">Itinéraire</a>
+          </div>
+          <div class="fiche-bloc">
+            <p class="fiche-label"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>Commander à emporter</p>
+            <a class="numero" href="tel:+33782609391">07 82 60 93 91</a>
+            <div class="contact-ligne">
+              <a href="mailto:larotisseriedejannah@gmail.com">larotisseriedejannah@<wbr>gmail.com</a>
+              <span class="reseaux">
+                <a href="https://www.instagram.com/larotisseriedejannah" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
+                <a href="https://www.facebook.com/share/1EoVRNadif/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#facebook"/></svg></a>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="plan-zone">
         <div class="plan" data-map
                data-map-src="https://www.openstreetmap.org/export/embed.html?bbox=2.6017%2C48.7368%2C2.6117%2C48.7408&amp;layer=mapnik&amp;marker=48.738829%2C2.606704"
                data-map-title="Plan : La Rôtisserie de Jannah, Centre Commercial du Parc à Lésigny">
             <div class="plan-message">
               <strong>Plan désactivé</strong>
               <p>Le plan est fourni par un service tiers (OpenStreetMap). En l'affichant, vous acceptez que ce service reçoive votre adresse IP et puisse déposer des cookies sur votre appareil.</p>
-              <button type="button" class="btn btn-plein btn-petit" data-map-accept>J'accepte et j'affiche le plan</button>
+              <button type="button" class="btn btn-flamme btn-petit" data-map-accept>J'accepte et j'affiche le plan</button>
             </div>
           </div>
-        </div>
-      </div>
-      <div class="wrap acces-fiche-wrap">
-        <div class="acces-fiche">
-          <h2 id="titre-acces">Nous trouver</h2>
-          <dl>
-            <div>
-              <dt>Adresse</dt>
-              <dd><address>Centre Commercial du Parc<br>Rue d'Artois, 77150 Lésigny</address>
-                <a class="lien" href="https://www.google.com/maps/dir/?api=1&amp;destination=48.738829,2.606704" target="_blank" rel="noopener">Itinéraire</a></dd>
-            </div>
-            <div>
-              <dt>Commander</dt>
-              <dd><a class="numero" href="tel:+33782609391">07 82 60 93 91</a>
-                <span class="acces-note">Sur place ou à emporter, on vous prépare tout.</span></dd>
-            </div>
-            <div>
-              <dt>Écrire</dt>
-              <dd class="contact-ligne">
-                <a href="mailto:larotisseriedejannah@gmail.com">larotisseriedejannah@<wbr>gmail.com</a>
-                <span class="reseaux">
-                  <a href="https://www.instagram.com/larotisseriedejannah" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg></a>
-                  <a href="https://www.facebook.com/share/1EoVRNadif/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#facebook"/></svg></a>
-                </span>
-              </dd>
-            </div>
-          </dl>
           <p class="plan-retrait" data-map-revoke-wrap hidden>
             <button type="button" class="bouton-texte" data-map-revoke>Retirer mon consentement pour le plan</button>
           </p>
@@ -290,8 +339,19 @@
   </main>
 
   <footer class="pied">
+    <div class="tricolore" aria-hidden="true"></div>
     <div class="wrap">
-      <div><strong>La Rôtisserie de Jannah</strong>, Centre Commercial du Parc, 77150 Lésigny<br>© <span data-year>2026</span>. Tous droits réservés.</div>
+      <img src="assets/img/b29b2cc9-375x346.webp" alt="" width="84" height="78" loading="lazy">
+      <div>
+        <strong>La Rôtisserie de Jannah</strong>
+        Centre Commercial du Parc, rue d'Artois, 77150 Lésigny · <a href="tel:+33782609391">07 82 60 93 91</a>
+      </div>
+      <nav aria-label="Pied de page">
+        <a href="index.html">Accueil</a>
+        <a href="carte.html">La carte</a>
+        <a href="index.html#infos">Horaires et accès</a>
+      </nav>
+      <p class="pied-bas">© <span data-year>2026</span> La Rôtisserie de Jannah. Tous droits réservés.</p>
     </div>
   </footer>
 
@@ -300,6 +360,6 @@
     Appeler
   </a>
 
-  <script src="assets/main.js?v=8" defer></script>
+  <script src="assets/main.js?v=9" defer></script>
 </body>
 </html>
