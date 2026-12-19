@@ -11,21 +11,25 @@ L'identité vient du logo et des mots du restaurant :
 Le site est donc une **rôtisserie de quartier, chaleureuse et familiale** :
 - un fond crème lumineux ;
 - la flamme pour l'énergie ;
-- le bleu France comme couleur sombre, à la place du noir ;
-- le doré de la peau du poulet pour les prix.
+- leur noir pour les parties sombres ;
+- leur jaune doré pour les prix.
 
 ## Couleurs
 
+Ces valeurs sont relevées sur le logo et sur l'ancien site du restaurant.
+
 | Nom | Hex | Rôle |
 |---|---|---|
-| Crème | `#fff7ea` | Fond principal |
+| Crème | `#fff7ea` | Fond principal (choix de lisibilité, pour que le site ne soit pas trop noir) |
 | Crème 2 | `#fbecd3` | Fonds secondaires, pastilles |
 | Blanc | `#ffffff` | Cartes, sections alternées |
-| Bleu France | `#13285e` | Sections sombres, fiche d'accès, pied de page, bandeau |
-| Rouge crête | `#d62828` | Début du dégradé du titre, liseré tricolore |
-| Flamme (bouton) | `#c2410c` | Boutons d'action (texte blanc, 5,2:1) |
-| Flamme vive | `#f26b1d` | Icônes, dégradés décoratifs (jamais sous du texte) |
-| Doré | `#fcbf49` | Étiquettes de prix, citation, accents sur le bleu |
+| Noir | `#151515` | Fond du logo et de leur site : sections sombres, bandeau, fiche d'accès, pied de page |
+| Rouge crête | `#c01818` | Crête du coq : début du dégradé du titre, liseré (décor uniquement) |
+| Orange | `#d96736` | Leur orange, tel quel : icônes, dégradés |
+| Orange bouton | `#b84f22` | Leur orange assombri, pour du texte blanc lisible (5,0:1) |
+| Jaune doré | `#f2c200` | Leur jaune : étiquettes de prix, citation |
+| Doré pâle | `#eedd95` | Couleur de leurs liens : accents sur fond noir |
+| Bleu drapeau | `#1c3a85` | Seulement dans le liseré tricolore |
 | Encre | `#1f1a15` | Texte |
 | Gris | `#5e554b` | Texte secondaire |
 | Filet | `#ecdcc1` | Contours fins |
@@ -46,13 +50,13 @@ Les deux polices sont hébergées sur le site, sans aucune requête vers Google.
 
 1. En-tête collant, qui devient translucide au défilement.
 2. Accueil : texte à gauche, photo ronde à droite dans un anneau de flamme, avec un texte qui tourne autour et deux étiquettes (10 €, 7j/7).
-3. Bandeau bleu défilant avec les engagements.
+3. Bandeau noir défilant avec les engagements.
 4. « Nos poulets rôtis » : cuisse, demi, entier.
 5. « Nos formules » : 3 + 2 cartes.
-6. « Chez Jannah » : section bleue, photo avec effet de profondeur, citation dorée, les 3 valeurs.
+6. « Chez Jannah » : section noire, photo avec effet de profondeur, citation dorée, les 3 valeurs.
 7. Questions fréquentes en accordéon.
-8. « Venir chez Jannah » : fiche bleue (horaires, adresse, téléphone) à côté du plan, qui ne s'affiche qu'après consentement.
-9. Pied de page bleu.
+8. « Venir chez Jannah » : fiche noire (horaires, adresse, téléphone) à côté du plan, qui ne s'affiche qu'après consentement.
+9. Pied de page noir.
 
 ## Mouvement
 
